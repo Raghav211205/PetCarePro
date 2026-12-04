@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Pets</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/appointment.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo"> 
+            <a href="index.html">
+            <i class="fa-solid fa-heart-pulse"></i> VetCare <span class="logo-plus">Plus</span>
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="pets.html" class="active" onclick="checkNavAuth(event)">My Pets</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="appointments.html" onclick="checkNavAuth(event)">Appointments</a></li>
+            
+            <li class="profile-dropdown">
+                <div class="profile-trigger" onclick="toggleProfileMenu()">
+                    <div class="user-avatar" id="header-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <span class="user-name" id="display-name">User</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="dropdown-menu" id="profileMenu">
+                    <div class="menu-header">
+                        <p id="dropdown-name" style="font-weight: 600; color: var(--text-color); margin: 0; font-size: 0.95rem; text-transform: none; letter-spacing: normal;">Loading...</p>
+                        <p id="dropdown-email" style="text-transform: none; margin: 2px 0 0 0; color: #94a3b8; font-size: 0.8rem; letter-spacing: normal;">loading...</p>
+                    </div>
+                    <div class="menu-divider"></div>
+                    <a href="#" id="logout-btn" class="logout-link"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+                </div>
+            </li>
+        </ul>
+    </nav>
+    <main class="container">
+        <h2 class="section-title">My Pets</h2>
+    
+        <div class="add-pet-form">
+            <h3>Add a New Pet</h3>
+            <form id="addPetForm">
+                <input type="text" name="name" placeholder="Pet's Name" required>
+                <input type="text" name="type" placeholder="Type (e.g., Dog, Cat)" required>
+                <input type="text" name="breed" placeholder="Breed" required>
+                <input type="number" name="age" placeholder="Age" required>
+                <button type="submit" class="btn-main">Add Pet</button>
+            </form>
+        </div>
+        <div class="pets-grid">
+            <!-- Pets will be inserted here by JavaScript -->
+        </div>
+    </main>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const token = localStorage.getItem('token');
+            const storedName = localStorage.getItem('userName') || localStorage.getItem('adminName');
+            const storedEmail = localStorage.getItem('userEmail') || localStorage.getItem('adminEmail');
+            const storedPhoto = localStorage.getItem('userPhoto');
+            
+            if (!token) {
+                window.location.href = 'login.html';
+            }
+
+            // Pre-fill profile display
+            if (storedName) {
+                document.getElementById('display-name').innerText = storedName;
+                document.getElementById('dropdown-name').innerText = storedName;
+            }
+            if (storedEmail) {
+                document.getElementById('dropdown-email').innerText = storedEmail;
+            }
+            if (storedPhoto) {
+                document.getElementById("header-avatar").innerHTML = `<img src="${storedPhoto}" alt="User" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">`;
+            }
+
+            // Sync from server in case local storage is missing name/email
+            try {
+                const profileRes = await fetch('/api/profile', {
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+                if (profileRes.ok) {
+                    const data = await profileRes.json();
+                    if (data.user && data.user.name) {
+                        document.getElementById('display-name').innerText = data.user.name;
+                        document.getElementById('dropdown-name').innerText = data.user.name;
+                        localStorage.setItem('userName', data.user.name);
+                    }
+                    if (data.user && data.user.email) {
+                        document.getElementById('dropdown-email').innerText = data.user.email;
+                        localStorage.setItem('userEmail', data.user.email);
+                    }
+                    if (data.profile && data.profile.photo) {
+                        document.getElementById("header-avatar").innerHTML = `<img src="${data.profile.photo}" alt="User" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">`;
+                        localStorage.setItem('userPhoto', data.profile.photo);
+                    }
+                }
+            } catch (error) {
+                console.error('Error fetching profile:', error);
+            }
+
+            const logoutBtn = document.getElementById('logout-btn');
+            logoutBtn.addEventListener('click', () => {
+                localStorage.removeItem('token');
+                localStorage.removeItem('userName');
+                localStorage.removeItem('userEmail');
+                localStorage.removeItem('userPhoto');
+                localStorage.removeItem('adminName');
+                localStorage.removeItem('adminEmail');
+                window.location.href = 'login.html';
+            });
+
+            const petsGrid = document.querySelector('.pets-grid');
+            const addPetForm = document.getElementById('addPetForm');
+
+            // Fetch and display pets
+            try {
+                const response = await fetch('/api/pets', {
+                    headers: {
+                        'Authorization': `Bearer ${token}`
+                    }
+                });
+                const pets = await response.json();
+                pets.forEach(pet => {
+                    const petCard = document.createElement('div');
+                    petCard.classList.add('pet-card');
+                    petCard.innerHTML = `
+                        <h4>${pet.name}</h4>
+                        <p>Type: ${pet.type}</p>
+                        <p>Breed: ${pet.breed}</p>
+                        <p>Age: ${pet.age}</p>
+                    `;
+                    petsGrid.appendChild(petCard);
+                });
+            } catch (error) {
+                console.error('Error fetching pets:', error);
+            }
+
+            // Handle add pet form submission
+            addPetForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const formData = new FormData(addPetForm);
+                const data = Object.fromEntries(formData.entries());
+
+                try {
+                    const response = await fetch('/api/pets', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Authorization': `Bearer ${token}`
+                        },
+                        body: JSON.stringify(data)
+                    });
+                    if (response.ok) {
+                        location.reload();
+                    } else {
+                        alert('Failed to add pet');
+                    }
+                } catch (error) {
+                    console.error('Error adding pet:', error);
+                }
+            });
+        });
+
+        // Toggle Dropdown
+        function toggleProfileMenu() {
+            document.getElementById("profileMenu").classList.toggle("show");
+        }
+
+        function openModal(id) {
+            document.getElementById(id).style.display = "block";
+            const menu = document.getElementById("profileMenu");
+            if (menu) menu.classList.remove("show"); // Close menu
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).style.display = "none";
+        }
+
+        // Check Auth for Navigation Links
+        function checkNavAuth(event) {
+            if (!localStorage.getItem('token')) {
+                event.preventDefault();
+                openModal('loginWarningModal');
+            }
+        }
+
+        // Close dropdown when clicking outside
+        window.onclick = function(event) {
+            if (!event.target.closest('.profile-dropdown')) {
+                const menu = document.getElementById("profileMenu");
+                if (menu) menu.classList.remove("show");
+            }
+            if (event.target.className === 'custom-modal') {
+                event.target.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Appointments</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/appointment.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo"> 
+            <a href="index.html">
+            <i class="fa-solid fa-heart-pulse"></i> VetCare <span class="logo-plus">Plus</span>
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="pets.html" onclick="checkNavAuth(event)">My Pets</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="appointments.html" class="active" onclick="checkNavAuth(event)">Appointments</a></li>
+            
+            <li class="profile-dropdown">
+                <div class="profile-trigger" onclick="toggleProfileMenu()">
+                    <div class="user-avatar" id="header-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <span class="user-name" id="display-name">User</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="dropdown-menu" id="profileMenu">
+                    <div class="menu-header">
+                        <p id="dropdown-name" style="font-weight: 600; color: var(--text-color); margin: 0; font-size: 0.95rem; text-transform: none; letter-spacing: normal;">Loading...</p>
+                        <p id="dropdown-email" style="text-transform: none; margin: 2px 0 0 0; color: #94a3b8; font-size: 0.8rem; letter-spacing: normal;">loading...</p>
+                    </div>
+                    <div class="menu-divider"></div>
+                    <a href="#" id="logout-btn" class="logout-link"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+                </div>
+            </li>
+        </ul>
+    </nav>
+    <main class="container">
+        <h2 class="section-title">My Appointments</h2>
+
+        <div class="add-appointment-form">
+            <h3>Book a New Appointment</h3>
+            <form id="addAppointmentForm">
+                <select name="pet" required>
+                    <option value="">Select a Pet</option>
+                    <!-- Pets will be inserted here by JavaScript -->
+                </select>
+                <input type="date" name="date" required>
+                <textarea name="reason" placeholder="Reason for appointment" required></textarea>
+                <button type="submit" class="btn-main">Book Appointment</button>
+            </form>
+        </div>
+        <div class="appointments-grid">
+            <!-- Appointments will be inserted here by JavaScript -->
+        </div>
+    </main>
+
+    <!-- Login Warning Modal -->
+    <div id="loginWarningModal" class="custom-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('loginWarningModal')">&times;</span>
+            <i class="fa-solid fa-circle-exclamation" style="font-size: 3.5rem; color: var(--highlight-color); margin-bottom: 20px;"></i>
+            <h3 style="margin-bottom: 15px; color: var(--primary-color); font-size: 1.5rem;">Authentication Required</h3>
+            <p style="margin-bottom: 25px; font-size: 1rem; color: #526777;">You must be logged in to fill out this form.</p>
+            <button onclick="window.location.href='login.html'" class="btn-main" style="width: 100%;">Go to Login</button>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const token = localStorage.getItem('token');
+            const storedName = localStorage.getItem('userName') || localStorage.getItem('adminName');
+            const storedEmail = localStorage.getItem('userEmail') || localStorage.getItem('adminEmail');
+            const storedPhoto = localStorage.getItem('userPhoto');
+            const logoutBtn = document.getElementById('logout-btn');
+            
+            const appointmentsGrid = document.querySelector('.appointments-grid');
+            const addAppointmentForm = document.getElementById('addAppointmentForm');
+            const petSelect = addAppointmentForm.querySelector('select[name="pet"]');
+
+            if (!token) {
+                document.getElementById('display-name').innerText = 'Guest';
+                document.querySelector('.menu-header').style.display = 'none';
+                document.querySelector('.menu-divider').style.display = 'none';
+                
+                if (logoutBtn) {
+                    logoutBtn.innerHTML = '<i class="fa-solid fa-right-to-bracket"></i> Login';
+                    logoutBtn.classList.remove('logout-link');
+                    logoutBtn.style.color = 'var(--primary-color)';
+                    logoutBtn.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        window.location.href = 'login.html';
+                    });
+                }
+            } else {
+                // Pre-fill profile display
+                if (storedName) {
+                    document.getElementById('display-name').innerText = storedName;
+                    document.getElementById('dropdown-name').innerText = storedName;
+                }
+                if (storedEmail) {
+                    document.getElementById('dropdown-email').innerText = storedEmail;
+                }
+                if (storedPhoto) {
+                    document.getElementById("header-avatar").innerHTML = `<img src="${storedPhoto}" alt="User" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">`;
+                }
+
+                // Sync from server in case local storage is missing name/email
+                try {
+                    const profileRes = await fetch('/api/profile', {
+                        headers: { 'Authorization': `Bearer ${token}` }
+                    });
+                    if (profileRes.ok) {
+                        const data = await profileRes.json();
+                        if (data.user && data.user.name) {
+                            document.getElementById('display-name').innerText = data.user.name;
+                            document.getElementById('dropdown-name').innerText = data.user.name;
+                            localStorage.setItem('userName', data.user.name);
+                        }
+                        if (data.user && data.user.email) {
+                            document.getElementById('dropdown-email').innerText = data.user.email;
+                            localStorage.setItem('userEmail', data.user.email);
+                        }
+                        if (data.profile && data.profile.photo) {
+                            document.getElementById("header-avatar").innerHTML = `<img src="${data.profile.photo}" alt="User" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">`;
+                            localStorage.setItem('userPhoto', data.profile.photo);
+                        }
+                    }
+                } catch (error) {
+                    console.error('Error fetching profile:', error);
+                }
+
+                logoutBtn.addEventListener('click', () => {
+                    localStorage.removeItem('token');
+                    localStorage.removeItem('userName');
+                    localStorage.removeItem('userEmail');
+                    localStorage.removeItem('userPhoto');
+                    localStorage.removeItem('adminName');
+                    localStorage.removeItem('adminEmail');
+                    window.location.href = 'login.html';
+                });
+
+                // Fetch and display appointments
+                try {
+                    const response = await fetch('/api/appointments', {
+                        headers: {
+                            'Authorization': `Bearer ${token}`
+                        }
+                    });
+                    const appointments = await response.json();
+                    appointments.forEach(appointment => {
+                        const appointmentCard = document.createElement('div');
+                        appointmentCard.classList.add('appointment-card');
+                        appointmentCard.innerHTML = `
+                            <h4>${appointment.pet.name}</h4>
+                            <p>Date: ${new Date(appointment.date).toLocaleDateString()}</p>
+                            <p>Reason: ${appointment.reason}</p>
+                        `;
+                        appointmentsGrid.appendChild(appointmentCard);
+                    });
+                } catch (error) {
+                    console.error('Error fetching appointments:', error);
+                }
+
+                // Fetch user's pets and populate the select dropdown
+                try {
+                    const response = await fetch('/api/pets', {
+                        headers: {
+                            'Authorization': `Bearer ${token}`
+                        }
+                    });
+                    const pets = await response.json();
+                    pets.forEach(pet => {
+                        const option = document.createElement('option');
+                        option.value = pet._id;
+                        option.textContent = pet.name;
+                        petSelect.appendChild(option);
+                    });
+                } catch (error) {
+                    console.error('Error fetching pets:', error);
+                }
+            }
+
+            // Check login status before interacting with the form
+            addAppointmentForm.addEventListener('focusin', function(event) {
+                if (!localStorage.getItem('token')) {
+                    event.target.blur(); // Unfocus instantly
+                    openModal('loginWarningModal');
+                }
+            });
+
+            addAppointmentForm.addEventListener('click', function(event) {
+                if (!localStorage.getItem('token') && (event.target.tagName === 'BUTTON' || event.target.tagName === 'INPUT' || event.target.tagName === 'TEXTAREA' || event.target.tagName === 'SELECT')) {
+                    event.preventDefault(); // Stop interaction
+                    openModal('loginWarningModal');
+                }
+            }, true);
+
+            // Handle add appointment form submission
+            addAppointmentForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const currentToken = localStorage.getItem('token');
+                if (!currentToken) {
+                    openModal('loginWarningModal');
+                    return;
+                }
+
+                const formData = new FormData(addAppointmentForm);
+                const data = Object.fromEntries(formData.entries());
+
+                try {
+                    const response = await fetch('/api/appointments', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Authorization': `Bearer ${currentToken}`
+                        },
+                        body: JSON.stringify(data)
+                    });
+                    if (response.ok) {
+                        location.reload();
+                    } else {
+                        alert('Failed to book appointment');
+                    }
+                } catch (error) {
+                    console.error('Error booking appointment:', error);
+                }
+            });
+        });
+
+        // Toggle Dropdown
+        function toggleProfileMenu() {
+            document.getElementById("profileMenu").classList.toggle("show");
+        }
+
+        function openModal(id) {
+            document.getElementById(id).style.display = "block";
+            const menu = document.getElementById("profileMenu");
+            if (menu) menu.classList.remove("show"); // Close menu
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).style.display = "none";
+        }
+
+        // Check Auth for Navigation Links
+        function checkNavAuth(event) {
+            if (!localStorage.getItem('token')) {
+                event.preventDefault();
+                openModal('loginWarningModal');
+            }
+        }
+
+        // Close dropdown when clicking outside
+        window.onclick = function(event) {
+            if (!event.target.closest('.profile-dropdown')) {
+                const menu = document.getElementById("profileMenu");
+                if (menu) menu.classList.remove("show");
+            }
+            if (event.target.className === 'custom-modal') {
+                event.target.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>

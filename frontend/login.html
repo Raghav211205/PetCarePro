@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Authentication</title>
+
+<link rel="stylesheet" href="css/login.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+<section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+<div class="container">
+
+
+<!-- FORM BOX -->
+<div class="form-box">
+
+<div id="auth-message" style="display: none; padding: 10px; border-radius: 5px; margin-bottom: 15px; text-align: center; font-size: 14px;"></div>
+
+<!-- LOGIN -->
+<form class="form login-form" id="loginForm">
+
+<h2>Welcome Back 👋</h2>
+
+<input type="email" name="email" placeholder="Email" required>
+<input type="password" name="password" placeholder="Password" required>
+
+<div style="text-align: right; width: 100%; margin-top: -10px; margin-bottom: 15px;">
+    <a href="#" onclick="toggleForgotPassword(event)" style="color: #4ECDC4; text-decoration: none; font-size: 13px; font-weight: 500;">Forgot Password?</a>
+</div>
+
+<button type="submit">Login</button>
+
+<p>
+Don't have an account?
+<span onclick="toggleForm()">Create Account</span>
+</p>
+
+</form>
+
+
+
+<!-- SIGNUP -->
+<form class="form signup-form" id="signupForm">
+
+<h2>Create Account 🚀</h2>
+
+<div id="stepDetails">
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="password" name="password" placeholder="Password" required>
+    <input type="password" placeholder="Confirm Password" required>
+    <button type="button" onclick="handleSignup()">Sign Up</button>
+</div>
+
+<div id="stepOtpSignup" style="display: none;">
+    <input type="text" id="signupOtp" name="otp" placeholder="Enter 6-digit OTP">
+    <button type="button" onclick="verifyOtpAndRegister()">Verify & Register</button>
+    <p><span onclick="toggleSignupStep()">Back</span></p>
+</div>
+
+
+<p>
+Already have an account?
+<span onclick="toggleForm()">Login</span>
+</p>
+
+</form>
+
+<!-- FORGOT PASSWORD -->
+<form class="form forgot-password-form" id="forgotPasswordForm" style="display: none; flex-direction: column;">
+
+<h2>Reset Password 🔒</h2>
+<p id="forgotPasswordDesc" style="font-size: 14px; color: #526777; text-align: center; margin-bottom: 20px;">Enter your email to receive an OTP.</p>
+
+<div id="stepEmail" style="width: 100%; display: flex; flex-direction: column;">
+    <input type="email" id="resetEmail" name="email" placeholder="Email Address" required>
+    <button type="submit">Send OTP</button>
+</div>
+
+<div id="stepOtp" style="display: none; width: 100%; flex-direction: column;">
+    <input type="text" id="resetOtp" name="otp" placeholder="Enter 6-digit OTP">
+    <input type="password" id="newPassword" name="newPassword" placeholder="New Password">
+    <button type="button" onclick="verifyOtpAndReset()">Reset Password</button>
+</div>
+
+<p>
+Remember your password?
+<span onclick="toggleForgotPassword(event)">Back to Login</span>
+</p>
+
+</form>
+
+</div>
+
+<!-- BRAND SIDE -->
+<div class="brand">
+
+<a href="index.html" style="text-decoration: none; color: inherit;">
+    <h1>PetCare <span class="highlight">Pro</span>🐾</h1>
+</a>
+
+<p>
+Premium care for your beloved pets.  
+Shop smart. Adopt love. Deliver happiness.
+</p>
+
+</div>
+
+
+</div>
+</div>
+</section>
+
+<script src="login.js"></script>
+<script>
+    const msgDiv = document.getElementById('auth-message');
+
+    function toggleForgotPassword(event) {
+        if(event) event.preventDefault();
+        const loginForm = document.getElementById('loginForm');
+        const forgotForm = document.getElementById('forgotPasswordForm');
+        
+        if (forgotForm.style.display === 'none' || forgotForm.style.display === '') {
+            loginForm.style.display = 'none';
+            forgotForm.style.display = 'flex';
+            
+            document.getElementById('stepEmail').style.display = 'flex';
+            document.getElementById('stepOtp').style.display = 'none';
+            document.getElementById('forgotPasswordDesc').textContent = 'Enter your email to receive an OTP.';
+            forgotForm.reset();
+        } else {
+            forgotForm.style.display = 'none';
+            loginForm.style.display = 'flex';
+        }
+    }
+
+    // Handle Login Form Submission
+    document.getElementById('loginForm').addEventListener('submit', async function(event) {
+        event.preventDefault(); // Prevent default page reload
+        
+        const formData = new FormData(this);
+        const data = Object.fromEntries(formData.entries());
+
+        // Clear previous messages
+        msgDiv.style.display = 'none';
+
+        try {
+            const response = await fetch('/api/auth/login', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            });
+
+            const result = await response.json();
+            
+            if (response.ok) {
+                // Store the token in local storage
+                localStorage.setItem('token', result.token);
+                if (result.user) {
+                    localStorage.setItem('userName', result.user.name);
+                    localStorage.setItem('userEmail', result.user.email);
+                }
+                // Redirect to pets page on successful login
+                window.location.href = 'index.html';
+            } else {
+                // Display red error message
+                msgDiv.style.display = 'block';
+                msgDiv.style.backgroundColor = '#f8d7da';
+                msgDiv.style.color = '#721c24';
+                msgDiv.textContent = result.message || 'Invalid email or password.';
+            }
+        } catch (error) {
+            console.error('Error:', error);
+            alert('Could not connect to the server. Is the backend running?');
+        }
+    });
+
+    // Store email from the signup form to be used in OTP verification
+    let signupEmail = '';
+
+    function toggleSignupStep() {
+        const stepDetails = document.getElementById('stepDetails');
+        const stepOtp = document.getElementById('stepOtpSignup');
+        if (stepOtp.style.display === 'none') {
+            stepOtp.style.display = 'block';
+            stepDetails.style.display = 'none';
+        } else {
+            stepOtp.style.display = 'none';
+            stepDetails.style.display = 'block';
+        }
+    }
+
+    async function handleSignup() {
+        const form = document.getElementById('signupForm');
+        // Clear previous messages
+        msgDiv.style.display = 'none';
+
+        const passwordInputs = form.querySelectorAll('input[type="password"]');
+        if (passwordInputs.length >= 2 && passwordInputs[0].value !== passwordInputs[1].value) {
+            msgDiv.style.display = 'block';
+            msgDiv.style.backgroundColor = '#f8d7da';
+            msgDiv.style.color = '#721c24';
+            msgDiv.textContent = 'Passwords do not match!';
+            return;
+        }
+
+        const formData = new FormData(form);
+        const data = Object.fromEntries(formData.entries());
+        signupEmail = data.email; // Store email
+
+        try {
+            const response = await fetch('/api/auth/register', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            });
+            const result = await response.json();
+            if (response.ok) {
+                // Display green success message
+                msgDiv.style.display = 'block';
+                msgDiv.style.backgroundColor = '#d4edda';
+                msgDiv.style.color = '#155724';
+                msgDiv.textContent = result.message || 'OTP sent to your email!';
+                toggleSignupStep(); // Switch to OTP view
+            } else {
+                // Display red error message
+                msgDiv.style.display = 'block';
+                msgDiv.style.backgroundColor = '#f8d7da';
+                msgDiv.style.color = '#721c24';
+                msgDiv.textContent = result.message || 'Error creating account.';
+            }
+        } catch (error) {
+            console.error('Error:', error);
+        }
+    }
+
+    async function verifyOtpAndRegister() {
+        const otp = document.getElementById('signupOtp').value;
+        if (!otp) {
+            msgDiv.style.display = 'block';
+            msgDiv.style.backgroundColor = '#f8d7da';
+            msgDiv.style.color = '#721c24';
+            msgDiv.textContent = 'Please enter the OTP.';
+            return;
+        }
+
+        try {
+            const response = await fetch('/api/auth/verify-otp', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ email: signupEmail, otp })
+            });
+            const result = await response.json();
+
+            if (response.ok) {
+                localStorage.setItem('token', result.token);
+                if (result.user) {
+                    localStorage.setItem('userName', result.user.name);
+                    localStorage.setItem('userEmail', result.user.email);
+                }
+                window.location.href = 'index.html';
+            } else {
+                msgDiv.style.display = 'block';
+                msgDiv.style.backgroundColor = '#f8d7da';
+                msgDiv.style.color = '#721c24';
+                msgDiv.textContent = result.message || 'Invalid OTP.';
+            }
+        } catch (error) {
+            console.error('Error:', error);
+        }
+    }
+
+    // Handle Forgot Password Submission
+    document.getElementById('forgotPasswordForm').addEventListener('submit', async function(event) {
+        event.preventDefault();
+        
+        const email = document.getElementById('resetEmail').value;
+        msgDiv.style.display = 'block';
+        msgDiv.style.backgroundColor = '#e2e3e5';
+        msgDiv.style.color = '#383d41';
+        msgDiv.textContent = 'Sending request...';
+
+        try {
+            const response = await fetch('/api/auth/forgot-password', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ email })
+            });
+
+            // Regardless of whether the email existed or not, we show a success message for security
+            msgDiv.style.backgroundColor = '#d4edda';
+            msgDiv.style.color = '#155724';
+            msgDiv.textContent = 'If an account with that email exists, an OTP has been sent.';
+            
+            document.getElementById('stepEmail').style.display = 'none';
+            document.getElementById('stepOtp').style.display = 'flex';
+            document.getElementById('forgotPasswordDesc').textContent = 'Enter the OTP sent to your email and a new password.';
+
+            setTimeout(() => {
+                msgDiv.style.display = 'none';
+            }, 4000);
+        } catch (error) {
+            console.error('Error:', error);
+            msgDiv.style.backgroundColor = '#f8d7da';
+            msgDiv.style.color = '#721c24';
+            msgDiv.textContent = 'Server error. Please try again later.';
+        }
+    });
+
+    async function verifyOtpAndReset() {
+        const email = document.getElementById('resetEmail').value;
+        const otp = document.getElementById('resetOtp').value;
+        const newPassword = document.getElementById('newPassword').value;
+
+        if (!otp || !newPassword) {
+            msgDiv.style.display = 'block';
+            msgDiv.style.backgroundColor = '#f8d7da';
+            msgDiv.style.color = '#721c24';
+            msgDiv.textContent = 'Please enter both OTP and new password.';
+            return;
+        }
+
+        msgDiv.style.display = 'block';
+        msgDiv.style.backgroundColor = '#e2e3e5';
+        msgDiv.style.color = '#383d41';
+        msgDiv.textContent = 'Verifying...';
+
+        try {
+            const response = await fetch('/api/auth/reset-password', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ email, otp, newPassword })
+            });
+
+            const result = await response.json();
+
+            if (response.ok) {
+                msgDiv.style.backgroundColor = '#d4edda';
+                msgDiv.style.color = '#155724';
+                msgDiv.textContent = 'Password reset successfully! You can now login.';
+                
+                setTimeout(() => {
+                    toggleForgotPassword();
+                    msgDiv.style.display = 'none';
+                }, 3000);
+            } else {
+                msgDiv.style.backgroundColor = '#f8d7da';
+                msgDiv.style.color = '#721c24';
+                msgDiv.textContent = result.message || 'Error resetting password.';
+            }
+        } catch (error) {
+            console.error('Error:', error);
+            msgDiv.style.backgroundColor = '#f8d7da';
+            msgDiv.style.color = '#721c24';
+            msgDiv.textContent = 'Server error. Please try again later.';
+        }
+    }
+</script>
+
+</body>
+</html>

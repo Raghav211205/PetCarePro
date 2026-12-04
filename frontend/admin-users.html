@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Users</title>
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <input type="checkbox" id="sidebar-toggle">
+    <div class="sidebar">
+        <div class="logo">
+            <h2>VetCare-Pro Admin</h2>
+        </div>
+        <ul class="nav">
+            <li><a href="admin-dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+            <li class="active"><a href="#"><i class="fas fa-users"></i> Users</a></li>
+            <li><a href="admin-pets.html"><i class="fas fa-paw"></i> Pets</a></li>
+            <li><a href="admin-appointments.html"><i class="fas fa-calendar-check"></i> Appointments</a></li>
+            <li><a href="admin-messages.html"><i class="fas fa-envelope"></i> Get In Touch</a></li>
+            <li><a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+        </ul>
+    </div>
+    <div class="main-content">
+        <header>
+            <div class="menu-toggle">
+                <label for="sidebar-toggle">
+                    <span class="fas fa-bars"></span>
+                </label>
+            </div>
+            <div class="search-wrapper">
+                <span class="fas fa-search"></span>
+                <input type="search" id="search-input" placeholder="Search">
+            </div>
+            <div class="user-wrapper">
+                <div class="admin-avatar"><i class="fas fa-user-shield"></i></div>
+                <div>
+                    <h4 id="admin-name">Admin</h4>
+                    <small>Super Admin</small>
+                </div>
+            </div>
+        </header>
+        <main>
+            <h2 class="title">Users</h2>
+            <div class="all-users-grid">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>All Users</h3>
+                    </div>
+                    <div class="card-body">
+                        <table width="100%">
+                            <thead>
+                                <tr>
+                                    <td>Name</td>
+                                    <td>Email</td>
+                                    <td>Action</td>
+                                </tr>
+                            </thead>
+                            <tbody id="all-users">
+                                <!-- Data will be inserted here by JavaScript -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const token = sessionStorage.getItem('token');
+            if (!token) {
+                window.location.href = 'admin-login.html';
+            }
+
+            const logoutBtn = document.getElementById('logout-btn');
+            logoutBtn.addEventListener('click', () => {
+                sessionStorage.removeItem('token');
+                sessionStorage.removeItem('adminName');
+                sessionStorage.removeItem('adminEmail');
+                window.location.href = 'admin-login.html';
+            });
+
+            const searchInput = document.getElementById('search-input');
+            searchInput.addEventListener('input', (e) => {
+                const searchValue = e.target.value.toLowerCase();
+                const table = document.querySelector('table');
+                const rows = table.querySelectorAll('tbody tr');
+                rows.forEach(row => {
+                    const rowText = row.textContent.toLowerCase();
+                    if (rowText.includes(searchValue)) {
+                        row.style.display = '';
+                    } else {
+                        row.style.display = 'none';
+                    }
+                });
+            });
+            
+            // Fetch admin user info
+            try {
+                const response = await fetch('/api/auth/admin-user', {
+                    headers: {
+                        'Authorization': `Bearer ${token}`
+                    }
+                });
+                const admin = await response.json();
+                if (admin && admin.name) {
+                    document.getElementById('admin-name').innerText = admin.name;
+                }
+            } catch (error) {
+                console.error('Error fetching admin user:', error);
+            }
+
+            // Fetch users
+            try {
+                const response = await fetch('/api/auth/users', {
+                    headers: {
+                        'Authorization': `Bearer ${token}`
+                    }
+                });
+                const users = await response.json();
+                const allUsersBody = document.getElementById('all-users');
+                users.forEach(user => {
+                    const tr = document.createElement('tr');
+                    tr.innerHTML = `
+                        <td>${user.name}</td>
+                        <td>${user.email}</td>
+                        <td><button class="delete-user-btn" data-id="${user._id}">Delete</button></td>
+                    `;
+                    allUsersBody.appendChild(tr);
+                });
+
+                // Add event listeners to delete user buttons
+                const deleteUserButtons = document.querySelectorAll('.delete-user-btn');
+                deleteUserButtons.forEach(button => {
+                    button.addEventListener('click', async (e) => {
+                        const userId = e.target.getAttribute('data-id');
+                        try {
+                            const response = await fetch(`/api/auth/users/${userId}`, {
+                                method: 'DELETE',
+                                headers: {
+                                    'Authorization': `Bearer ${token}`
+                                }
+                            });
+                            if (response.ok) {
+                                // Remove the row from the table
+                                e.target.parentElement.parentElement.remove();
+                            } else {
+                                console.error('Error deleting user');
+                            }
+                        } catch (error) {
+                            console.error('Error deleting user:', error);
+                        }
+                    });
+                });
+            } catch (error) {
+                console.error('Error fetching users:', error);
+            }
+        });
+    </script>
+</body>
+</html>

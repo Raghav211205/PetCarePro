@@ -1,0 +1,610 @@
+/* VetCare Plus - Light & Luxurious Theme 
+   Focus: Softness, Clarity, and Premium Interactions
+*/
+
+:root {
+    --primary-color: #1A535C;    /* Deep Teal */
+    --secondary-color: #4ECDC4;  /* Light Turquoise/Mint */
+    --accent-color: #F7FFF7;     /* Off-White */
+    --highlight-color: #FF6B6B;  /* Coral Red */
+    --text-main: #2D3E4E;        /* Soft Charcoal */
+    --text-light: #7F8C8D;       /* Muted Slate */
+    --bg-gradient: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+    --glass-white: rgba(255, 255, 255, 0.8);
+    --shadow-soft: 0 10px 40px rgba(26, 83, 92, 0.05);
+    --shadow-hover: 0 20px 50px rgba(26, 83, 92, 0.12);
+    --border-radius-lg: 24px;
+    --border-radius-md: 16px;
+    --transition-lux: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg-gradient);
+    color: var(--text-main);
+    line-height: 1.7;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* --- Navigation: Floating Glass Effect --- */
+.navbar {
+    background: var(--glass-white);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.02);
+}
+
+.logo a {
+    text-decoration: none;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    letter-spacing: -0.5px;
+}
+
+.logo i {
+    color: var(--highlight-color);
+    margin-right: 8px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: var(--transition-lux);
+    opacity: 0.7;
+}
+
+.nav-links a:hover, 
+.nav-links a.active {
+    opacity: 1;
+    color: var(--primary-color);
+    transform: translateY(-1px);
+}
+
+/* --- Main Layout --- */
+.container {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 30px;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 3.5rem;
+    letter-spacing: -1px;
+}
+
+/* --- Luxurious Cards (Pets & Appointments) --- */
+.pets-grid, .appointments-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 35px;
+    margin-bottom: 6rem;
+}
+
+.pet-card, .appointment-card {
+    background: var(--white);
+    background: linear-gradient(to bottom right, #ffffff, #f9fdfd);
+    padding: 3rem 2rem;
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-soft);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    transition: var(--transition-lux);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pet-card:hover, .appointment-card:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--secondary-color);
+}
+
+.pet-card i, .appointment-card i {
+    font-size: 2rem;
+    color: var(--secondary-color);
+    background: var(--accent-color);
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    border-radius: 20px;
+    margin-bottom: 1.5rem;
+    box-shadow: inset 0 0 15px rgba(78, 205, 196, 0.1);
+}
+
+.pet-card h3 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.pet-card p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+}
+
+/* --- Luxurious Forms --- */
+.add-pet-form, .add-appointment-form {
+    background: var(--glass-white);
+    backdrop-filter: blur(10px);
+    padding: 4rem;
+    border-radius: 30px;
+    box-shadow: var(--shadow-soft);
+    max-width: 650px;
+    margin: 0 auto;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+form h3 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+    font-size: 1.8rem;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 18px 25px;
+    margin-bottom: 20px;
+    border-radius: var(--border-radius-md);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    background: rgba(255, 255, 255, 0.5);
+    font-family: inherit;
+    font-size: 1rem;
+    transition: var(--transition-lux);
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    background: var(--white);
+    border-color: var(--secondary-color);
+    box-shadow: 0 10px 25px rgba(78, 205, 196, 0.1);
+}
+/* --- Centering the Form Containers --- */
+.add-pet-form, 
+.add-appointment-form {
+    background: var(--white);
+    background: linear-gradient(145deg, #ffffff, #f0f7f7); /* Very subtle luxury gradient */
+    padding: 3.5rem;
+    border-radius: 30px;
+    box-shadow: var(--shadow-soft);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    
+    /* The "Center" Magic */
+    max-width: 550px;
+    margin: 2rem auto; /* Top/Bottom margin, Auto Left/Right centers it */
+    
+    /* Internal Alignment */
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    text-align: center;
+}
+
+/* --- Centering the Form Elements --- */
+#addPetForm, 
+#addAppointmentForm {
+    width: 100%; /* Spans the width of the max-width container */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center; /* Centers children (inputs) horizontally */
+}
+
+/* --- Ensuring Inputs Look Uniform --- */
+input, 
+select, 
+textarea {
+    width: 100%; /* Makes them consistent */
+    max-width: 450px; /* Optional: adds extra breathing room inside the box */
+    padding: 16px 20px;
+    border-radius: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    background: #fcfdfe;
+    transition: var(--transition-lux);
+}
+
+/* --- The Centered Action Button --- */
+.btn-main {
+    width: 100%;
+    max-width: 450px; /* Matches input width for a clean vertical line */
+    padding: 18px;
+    border-radius: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+
+/* --- Title Alignment --- */
+.add-pet-form h3, 
+.add-appointment-form h3 {
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    position: relative;
+}
+
+/* Optional: Decorative line under title for luxury feel */
+.add-pet-form h3::after, 
+.add-appointment-form h3::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: var(--secondary-color);
+    margin: 10px auto 0; /* Centers the decorative line */
+    border-radius: 10px;
+}
+/* --- The Master Button --- */
+.btn-main {
+    width: 100%;
+    background: var(--primary-color); /* Elegant Teal base */
+    color: white;
+    padding: 20px;
+    border: none;
+    border-radius: var(--border-radius-md);
+    font-weight: 600;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: var(--transition-lux);
+    box-shadow: 0 10px 30px rgba(26, 83, 92, 0.2);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-main:hover {
+    background: var(--secondary-color);
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(78, 205, 196, 0.3);
+}
+
+/* --- Responsive Layout --- */
+@media (max-width: 768px) {
+    .container { margin: 2rem auto; }
+    .navbar { padding: 1rem 5%; }
+    .nav-links { display: none; }
+    .add-pet-form { padding: 2.5rem 1.5rem; }
+}
+
+/* --- Responsive appointments and pets pages --- */
+body {
+    background:
+        radial-gradient(ellipse at 10% 12%, rgba(78, 205, 196, 0.1), transparent 34rem),
+        linear-gradient(180deg, #f7fbfa 0%, #eef6f4 100%);
+}
+
+.navbar {
+    width: 100%;
+    padding: 12px clamp(20px, 5vw, 72px);
+    border-bottom: 1px solid rgba(26, 83, 92, 0.08);
+}
+
+.logo a {
+    color: var(--primary-color);
+}
+
+.logo i,
+.logo .logo-plus {
+    color: var(--secondary-color);
+}
+
+.nav-links {
+    align-items: center;
+    gap: clamp(14px, 2vw, 28px);
+}
+
+.nav-links a {
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+    transition: color 180ms ease, border-color 180ms ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--primary-color);
+    border-bottom-color: var(--secondary-color);
+}
+
+.profile-trigger {
+    background: var(--primary-color);
+    color: var(--white);
+}
+
+.profile-trigger .user-name {
+    color: var(--white);
+}
+
+main.container {
+    width: min(1120px, calc(100% - 40px));
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: clamp(42px, 7vw, 76px) 0 90px;
+}
+
+.section-title {
+    margin: 0 0 36px;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    line-height: 1.2;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 54px;
+    height: 4px;
+    margin: 14px auto 0;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--secondary-color), #249a92);
+}
+
+.add-pet-form,
+.add-appointment-form {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto 34px;
+    padding: clamp(24px, 4vw, 42px);
+    border: 1px solid rgba(26, 83, 92, 0.08);
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 18px 48px rgba(26, 83, 92, 0.09);
+    text-align: left;
+}
+
+.add-pet-form h3,
+.add-appointment-form h3 {
+    margin: 0 0 26px;
+    font-size: clamp(1.35rem, 3vw, 1.75rem);
+    text-align: left;
+}
+
+.add-pet-form h3::after,
+.add-appointment-form h3::after {
+    width: 42px;
+    margin: 10px 0 0;
+}
+
+#addPetForm,
+#addAppointmentForm {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    align-items: stretch;
+}
+
+#addPetForm input,
+#addAppointmentForm input,
+#addAppointmentForm select,
+#addAppointmentForm textarea {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    margin: 0;
+    padding: 14px 16px;
+    border: 1px solid #dce9e6;
+    border-radius: 13px;
+    background: #f9fcfb;
+    color: var(--text-main);
+    font: inherit;
+}
+
+#addPetForm input:focus,
+#addAppointmentForm input:focus,
+#addAppointmentForm select:focus,
+#addAppointmentForm textarea:focus {
+    border-color: var(--secondary-color);
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(78, 205, 196, 0.14);
+}
+
+#addAppointmentForm textarea,
+#addAppointmentForm button,
+#addPetForm button {
+    grid-column: 1 / -1;
+}
+
+#addAppointmentForm textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#addPetForm .btn-main,
+#addAppointmentForm .btn-main {
+    width: 100%;
+    max-width: none;
+    margin: 2px 0 0;
+    padding: 15px 20px;
+    border: 0;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #32b5a9, #1a6872);
+    box-shadow: 0 10px 22px rgba(26, 104, 114, 0.18);
+    color: #fff;
+    font-size: 0.95rem;
+    letter-spacing: 0.6px;
+}
+
+#addPetForm .btn-main:hover,
+#addAppointmentForm .btn-main:hover {
+    background: linear-gradient(135deg, #279f96, #155660);
+    box-shadow: 0 14px 28px rgba(26, 104, 114, 0.24);
+}
+
+.pets-grid,
+.appointments-grid {
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 20px;
+    margin: 36px 0 0;
+}
+
+.pet-card,
+.appointment-card {
+    min-width: 0;
+    padding: 24px;
+    align-items: stretch;
+    border: 1px solid rgba(26, 83, 92, 0.09);
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 12px 32px rgba(26, 83, 92, 0.07);
+    text-align: left;
+    transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+
+.pet-card:hover,
+.appointment-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(78, 205, 196, 0.65);
+    box-shadow: 0 20px 40px rgba(26, 83, 92, 0.12);
+}
+
+.pet-card h4,
+.appointment-card h4 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 14px;
+    color: var(--primary-color);
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.pet-card h4::before,
+.appointment-card h4::before {
+    display: grid;
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+    place-items: center;
+    border-radius: 14px;
+    background: #e8f7f4;
+    color: #258f88;
+    font-family: "Font Awesome 6 Free";
+    font-size: 1.1rem;
+    font-weight: 900;
+}
+
+.pet-card h4::before {
+    content: "\f1b0";
+}
+
+.appointment-card h4::before {
+    content: "\f073";
+}
+
+.pet-card p,
+.appointment-card p {
+    margin: 5px 0 0;
+    padding: 9px 12px;
+    border-radius: 10px;
+    background: #f4f8f7;
+    color: #5d7071;
+    font-size: 0.92rem;
+}
+
+@media (max-width: 992px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 6px 16px;
+    }
+
+    .nav-links {
+        display: flex;
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+        justify-content: flex-start;
+        gap: 20px;
+        margin: 0;
+        padding: 8px 0 4px;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-links li {
+        flex: 0 0 auto;
+    }
+
+    .nav-links a {
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 600px) {
+    main.container {
+        width: calc(100% - 32px);
+        padding-top: 36px;
+    }
+
+    .section-title {
+        margin-bottom: 28px;
+    }
+
+    .add-pet-form,
+    .add-appointment-form {
+        margin-bottom: 24px;
+        padding: 24px 18px;
+        border-radius: 20px;
+    }
+
+    #addPetForm,
+    #addAppointmentForm {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    #addAppointmentForm textarea,
+    #addAppointmentForm button,
+    #addPetForm button {
+        grid-column: auto;
+    }
+
+    .pets-grid,
+    .appointments-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .pet-card,
+    .appointment-card {
+        padding: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
+}

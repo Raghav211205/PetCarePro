@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PetCare-Pro | Premium Pet Care</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <!-- Font Awesome for Icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    </head>
+    <body>
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="logo"> 
+                <a href="admin-login.html" class="logo-link" aria-label="VetCare-Pro to PetCare-Pro">
+                    <i class="fa-solid fa-heart-pulse logo-heart"></i><span class="logo-wordmark"><span class="logo-vp-badge"><span class="logo-letter logo-letter-v">V</span><span class="logo-letter logo-letter-p">P</span></span>etCare</span> <span class="logo-plus">Pro</span>
+                </a>
+            </div>
+            <!-- <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="pets.html">My Pets </a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact"> Contact </a></li>
+                <li><a href="appointments.html" class="btn-nav">Appointments</a></li>
+                <li><a href="login.html" class="btn-nav" onclick="openForm()">Login</a></li>
+                <li><a href="#" id="logout-btn">Logout</a></li>
+                <li><a href="shop/cart/cart.html" class="cart-icon"><i class="fa-solid fa-cart-shopping"></i></a></li> 
+            </ul> -->
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="pets.html" onclick="checkNavAuth(event)">My Pets</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="appointments.html" onclick="checkNavAuth(event)">Appointments</a></li>
+    
+                <li>
+                    <a href="profile.html" class="profile-trigger" id="profile-link" style="text-decoration: none;">
+                        <div class="user-avatar" id="header-avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <span class="user-name" id="display-name">User</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <span class="hero-badge"><i class="fa-solid fa-shield-heart"></i> Trusted by 10,000+ Pets</span>
+                <h1>Your Pet's Health <span class="highlight">Is Our Priority</span></h1>
+                <p>Comprehensive veterinary care, grooming, and premium pet products all under one roof. Because your furry family deserves the best.</p>
+                <div class="hero-buttons">
+                    <a href="appointments.html" class="btn-main" onclick="checkNavAuth(event)"><i class="fa-solid fa-calendar-check"></i> Book Appointment</a>
+                    <a href="#services" class="btn-secondary"><i class="fa-solid fa-stethoscope"></i> Our Services</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">5k+</span>
+                        <span class="stat-label">Happy Pets</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Emergency Care</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Services Section -->
+        <section id="services" class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fa-solid fa-dog"></i>
+                    <h3>Dog Walking</h3>
+                    <p>Keep your pup active and happy professional with our walking services.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-bath"></i>
+                    <h3>Grooming</h3>
+                    <p>Full grooming packages including baths, haircuts, and nail trimming.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-bed"></i>
+                    <h3>Boarding</h3>
+                    <p>A safe and comfortable home away from home while you are away.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-utensils"></i>
+                    <h3>Nutrition   </h3>
+                    <p>Personalized diet plans and premium organic food delivery.</p>
+                </div>
+            </div>
+        </section>
+        <!-- MEDICAL SECTION -->
+        <section id="medical" class="medical-section">
+            <div class="container">
+                <span class="section-subtitle">Medical Services</span>
+                <h2 class="section-title">Advanced Veterinary Care</h2>
+                <div class="medical-grid">
+                    <div class="medical-card">
+                        <div class="medical-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                        <h3>Cardiology</h3>
+                        <ul>
+                            <li><i class="fa-solid fa-check"></i> Heart Ultrasound</li>
+                            <li><i class="fa-solid fa-check"></i> ECG Monitoring</li>
+                            <li><i class="fa-solid fa-check"></i> Blood Pressure</li>
+                        </ul>
+                        <a href="#contact" class="btn-text">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="medical-card">
+                        <div class="medical-icon"><i class="fa-solid fa-bone"></i></div>
+                        <h3>Orthopedics</h3>
+                        <ul>
+                            <li><i class="fa-solid fa-check"></i> Hip Replacement</li>
+                            <li><i class="fa-solid fa-check"></i> Fracture Repair</li>
+                            <li><i class="fa-solid fa-check"></i> Joint Treatments</li>
+                        </ul>
+                        <a href="#contact" class="btn-text">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="medical-card">
+                        <div class="medical-icon"><i class="fa-solid fa-microscope"></i></div>
+                        <h3>Laboratory</h3>
+                        <ul>
+                            <li><i class="fa-solid fa-check"></i> Blood Tests</li>
+                            <li><i class="fa-solid fa-check"></i> Urine Analysis</li>
+                            <li><i class="fa-solid fa-check"></i> Pathology</li>
+                        </ul>
+                        <a href="#contact" class="btn-text">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <!-- <_div class="medical-card">
+                        <div class="medical-icon"><i class="fa-solid fa-x-ray"></i></div>
+                        <h3>Imaging</h3>
+                        <ul>
+                            <li><i class="fa-solid fa-check"></i> X-Ray Services</li>
+                            <li><i class="fa-solid fa-check"></i> Ultrasound</li>
+                            <li><i class="fa-solid fa-check"></i> CT Scan</li>
+                        </ul>
+                        <a href="#" class="btn-text">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </_div> -->
+                </div>
+                <div class="emergency-banner">
+                    <div class="emergency-content">
+                        <i class="fa-solid fa-truck-medical"></i>
+                        <div>
+                            <h3>24/7 Emergency Care</h3>
+                            <p>Our emergency team is available round the clock.</p>
+                        </div>
+                    </div>
+                    <a href="tel:18007438" class="btn-emergency"><i class="fa-solid fa-phone"></i> Call Now</a>
+                </div>
+            </div>
+        </section>
+        <!-- PHARMACY SECTION -->
+        <section id="pharmacy" class="pharmacy-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Medical Services</span>
+                    <h2 class="section-title">Pet Pharmacy & Products</h2>
+                    <p>Shop medications, supplements, and pet care products.</p>
+                </div>
+                <div class="pharmacy-categories">
+                    <button class="category-btn active">All</button>
+                    <button class="category-btn">Medications</button>
+                    <button class="category-btn">Supplements</button>
+                    <button class="category-btn">Preventative</button>
+                    <button class="category-btn">Care Products</button>
+                </div>
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <span class="product-badge">Prescription</span>
+                        <div class="product-image"><i class="fa-solid fa-pills"></i></div>
+                        <div class="product-info">
+                            <span class="product-category">Antibiotics</span>
+                            <h4>PetAmox 250mg</h4>
+                            <p>Broad-spectrum antibiotic for dogs & cats</p>
+                            <div class="product-price">
+                                <!-- <span class="price">$24.99</span> -->
+                                <!-- <span class="original-price">$29.99</span> -->
+                            </div>
+                            <!-- <button class="btn-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button> -->
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <span class="product-badge sale">Sale</span>
+                        <div class="product-image"><i class="fa-solid fa-paw"></i></div>
+                        <div class="product-info">
+                            <span class="product-category">Flea & Tick</span>
+                            <h4>FlexiGuard Plus</h4>
+                            <p>Monthly flea and tick prevention</p>
+                            <div class="product-price">
+                                <!-- <span class="price">$39.99</span> -->
+                            </div>
+                            <!-- <button class="btn-add-cart"><i class="fa-solid fa-cart-plus" ></i> Add to Cart</button> -->
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image"><i class="fa-solid fa-capsules"></i></div>
+                        <div class="product-info">
+                            <span class="product-category">Joints</span>
+                            <h4>Joint Support Plus</h4>
+                            <p>Glucosamine for mobility</p>
+                            <div class="product-price">
+                                <!-- <span class="price">$34.99</span> -->
+                            </div>
+                            <!-- <button class="btn-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button> -->
+                        </div>
+                    </div>
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-image"><i class="fa-solid fa-prescription-bottle"></i></div>
+                        <div class="product-info">
+                            <span class="product-category">Pain Relief</span>
+                            <h4>PetRidol 50mg</h4>
+                            <p>Anti-inflammatory for dogs</p>
+                            <div class="product-price">
+                                <!-- <span class="price">$19.99</span> -->
+                            </div>
+                            <!-- <button class="btn-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="pharmacy-features">
+                    <div class="feature-item">
+                        <i class="fa-solid fa-truck-fast"></i>
+                        <div>
+                            <h4>Fast Delivery</h4>
+                            <p>Same-time delivery</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-file-prescription"></i>
+                        <div>
+                            <h4>Prescription Upload</h4>
+                            <p>Easy online upload</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <div>
+                            <h4>Verified Products</h4>
+                            <p>100% authentic</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-headset"></i>
+                        <div>
+                            <h4>24/7 Pharmacist</h4>
+                            <p>Expert support</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container about-flex">
+                <div class="about-text">
+                    <h2>Why Choose VetCare-Pro?</h2>
+                    <p>At VetCare-Pro, we understand that your pet is part of the family. Our certified staff is trained to handle pets of all sizes and temperaments.</p>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> Certified Pet Care Specialists</li>
+                        <li><i class="fa-solid fa-check"></i> 24/7 Emergency Support</li>
+                        <li><i class="fa-solid fa-check"></i> Real-time Photo Updates</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <!-- Placeholder for an image -->
+                    <div class="img-placeholder"><i class="fa-solid fa-cat"></i></div>
+                </div>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section id="contact" class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div id="success-message" style="display: none; color: #586e5d; background-color: #d4edda; padding: 10px; border: 1px solid #c3e6cb; border-radius: 5px; margin-bottom: 15px; text-align: center;">
+                    Your message has been sent successfully!
+                </div>
+                <form id="contactForm">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <select name="service">
+                        <option value="">Select Service</option>
+                        <option value="walking">Dog Walking</option>
+                        <option value="grooming">Grooming</option>
+                        <option value="boarding">Boarding</option>
+                    </select>
+                    <textarea name="message" rows="5" placeholder="Tell us about your pet..." required></textarea>
+                    <button type="submit" class="btn-main">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Login Warning Modal -->
+        <div id="loginWarningModal" class="custom-modal">
+            <div class="modal-content">
+                <span class="close-modal" onclick="closeModal('loginWarningModal')">&times;</span>
+                <i class="fa-solid fa-circle-exclamation" style="font-size: 3.5rem; color: var(--highlight-color); margin-bottom: 20px;"></i>
+                <h3 style="margin-bottom: 15px; color: var(--primary-color); font-size: 1.5rem;">Authentication Required</h3>
+                <p style="margin-bottom: 25px; font-size: 1rem; color: #526777;">You must be logged in to fill out this form.</p>
+                <button onclick="window.location.href='login.html'" class="btn-main" style="width: 100%;">Go to Login</button>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-content">
+                <p>&copy; 2026 VetCare-Pro Pet Care. All rights reserved.</p>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+        </footer>
+        <script>
+            
+            // Load User Data
+            document.addEventListener('DOMContentLoaded', async () => {
+                const token = localStorage.getItem('token');
+                const storedName = localStorage.getItem('userName') || localStorage.getItem('adminName');
+                const storedEmail = localStorage.getItem('userEmail') || localStorage.getItem('adminEmail');
+                const storedPhoto = localStorage.getItem('userPhoto');
+                const profileLink = document.getElementById('profile-link');
+
+                if (!token) {
+                    // User is not logged in
+                    document.getElementById('display-name').innerText = 'Login';
+                    if (profileLink) {
+                        profileLink.href = 'login.html';
+                    }
+                } else {
+                    // Pre-fill from login details stored in localStorage
+                    if (storedName) {
+                        document.getElementById('display-name').innerText = storedName;
+                    }
+                    if (storedPhoto) {
+                        document.getElementById("header-avatar").innerHTML = `<img src="${storedPhoto}" alt="User" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">`;
+                    }
+                    
+                    try {
+                        const response = await fetch('/api/profile', {
+                            headers: { 'Authorization': `Bearer ${token}` }
+                        });
+                        if (response.ok) {
+                            const data = await response.json();
+                            
+                            if (data.user && data.user.name) {
+                                document.getElementById('display-name').innerText = data.user.name;
+                                localStorage.setItem('userName', data.user.name);
+                            }
+                            if (data.user && data.user.email) {
+                                localStorage.setItem('userEmail', data.user.email);
+                            }
+                            if (data.profile && data.profile.photo) {
+                                document.getElementById("header-avatar").innerHTML = `<img src="${data.profile.photo}" alt="User" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">`;
+                                localStorage.setItem('userPhoto', data.profile.photo);
+                            }
+                        }
+                    } catch (error) {
+                        console.error('Error fetching profile:', error);
+                    }
+                }
+            });
+            
+            
+            // Check login status before interacting with the contact form
+            const contactForm = document.getElementById('contactForm');
+            
+            contactForm.addEventListener('focusin', function(event) {
+                const token = localStorage.getItem('token');
+                if (!token) {
+                    event.target.blur(); // Unfocus the input instantly
+                    openModal('loginWarningModal');
+                }
+            });
+
+            contactForm.addEventListener('click', function(event) {
+                const token = localStorage.getItem('token');
+                if (!token && (event.target.tagName === 'BUTTON' || event.target.tagName === 'INPUT' || event.target.tagName === 'TEXTAREA' || event.target.tagName === 'SELECT')) {
+                    event.preventDefault(); // Stop interaction
+                    openModal('loginWarningModal');
+                }
+            }, true); // Use capture phase
+
+            document.getElementById('contactForm').addEventListener('submit', async function(event) {
+                event.preventDefault(); // Prevent the default page reload
+
+                const token = localStorage.getItem('token');
+                if (!token) {
+                    openModal('loginWarningModal');
+                    return;
+                }
+
+                // Gather the form data
+                const formData = new FormData(this);
+                const data = Object.fromEntries(formData.entries());
+
+                try {
+                    // Send data to backend using fetch
+                    const response = await fetch('/api/get-in-touch', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(data)
+                    });
+
+                    if (response.ok) {
+                        // Show success message and clear the form
+                        document.getElementById('success-message').style.display = 'block';
+                        this.reset();
+                        
+                        // Automatically hide the message after 5 seconds
+                        setTimeout(() => {
+                            document.getElementById('success-message').style.display = 'none';
+                        }, 5000);
+                    }
+                } catch (error) {
+                    console.error('Error:', error);
+                    alert('Could not connect to the server. Is the backend running?');
+                }
+            });
+
+// Modal Controls
+function openModal(id) {
+    document.getElementById(id).style.display = "block";
+}
+
+function closeModal(id) {
+    document.getElementById(id).style.display = "none";
+}
+
+// Check Auth for Navigation Links
+function checkNavAuth(event) {
+    if (!localStorage.getItem('token')) {
+        event.preventDefault();
+        openModal('loginWarningModal');
+    }
+}
+
+// Close modals when clicking outside
+window.onclick = function(event) {
+    if (event.target.className === 'custom-modal') {
+        event.target.style.display = "none";
+    }
+}
+        </script>
+        <script src="js/script.js"></script>
+    </body>
+</html>

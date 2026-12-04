@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | VetCare-Pro</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f4f7f9;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .profile-page {
+            flex: 1;
+            max-width: 1060px;
+            width: 100%;
+            margin: 2.25rem auto 3rem;
+            padding: 0 1.25rem;
+        }
+
+        .profile-header-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .profile-header-bar h1 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .profile-header-bar p {
+            color: #64748b;
+            font-size: 0.92rem;
+            margin-top: 2px;
+        }
+
+        .back-home-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 9px 16px;
+            border-radius: 10px;
+            background: #ffffff;
+            color: var(--primary-color);
+            border: 1px solid #e2e8f0;
+            text-decoration: none;
+            font-size: 0.88rem;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .back-home-link:hover {
+            border-color: var(--secondary-color);
+            background: #f8fafc;
+        }
+
+        .profile-grid {
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            gap: 1.5rem;
+            align-items: start;
+        }
+
+        .profile-card {
+            background: #ffffff;
+            border-radius: 16px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+            padding: 1.75rem;
+        }
+
+        .avatar-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .profile-avatar-lg {
+            width: 132px;
+            height: 132px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            overflow: hidden;
+            border: 4px solid #ffffff;
+            box-shadow: 0 8px 20px rgba(26, 83, 92, 0.16);
+            margin-bottom: 1rem;
+        }
+
+        .profile-avatar-lg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .avatar-section h2 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #1e293b;
+        }
+
+        .avatar-section .user-email-label {
+            font-size: 0.86rem;
+            color: #64748b;
+            margin-top: 2px;
+            word-break: break-word;
+        }
+
+        .photo-actions {
+            width: 100%;
+            margin-top: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .file-upload-label {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 10px 14px;
+            border-radius: 10px;
+            background: #f1f5f9;
+            color: #1e293b;
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            border: 1px dashed #cbd5e1;
+            transition: all 0.2s ease;
+        }
+
+        .file-upload-label:hover {
+            background: #e2e8f0;
+            border-color: var(--primary-color);
+        }
+
+        .file-upload-label input {
+            display: none;
+        }
+
+        .btn-save-photo {
+            width: 100%;
+            padding: 10px 16px;
+            border: none;
+            border-radius: 10px;
+            background: var(--primary-color);
+            color: #ffffff;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-save-photo:hover:not(:disabled) {
+            background: #144249;
+        }
+
+        .btn-save-photo:disabled {
+            opacity: 0.55;
+            cursor: not-allowed;
+        }
+
+        .btn-remove-photo {
+            width: 100%;
+            padding: 9px 14px;
+            border: none;
+            border-radius: 10px;
+            background: #fee2e2;
+            color: #dc2626;
+            font-size: 0.84rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-remove-photo:hover {
+            background: #dc2626;
+            color: #ffffff;
+        }
+
+        .quick-links {
+            width: 100%;
+            margin-top: 1.5rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .quick-links a {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 9px 12px;
+            border-radius: 10px;
+            text-decoration: none;
+            color: #334155;
+            font-size: 0.88rem;
+            font-weight: 500;
+            background: #f8fafc;
+            transition: all 0.2s ease;
+        }
+
+        .quick-links a:hover {
+            background: rgba(78, 205, 196, 0.14);
+            color: var(--primary-color);
+        }
+
+        .form-card-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 1.25rem;
+            padding-bottom: 0.85rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.1rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            font-size: 0.84rem;
+            font-weight: 600;
+            color: #334155;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 11px 14px;
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 0.92rem;
+            color: #1e293b;
+            background: #ffffff;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 3px rgba(78, 205, 196, 0.2);
+        }
+
+        .form-actions {
+            margin-top: 1.4rem;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 1rem;
+        }
+
+        .status-banner {
+            display: none;
+            padding: 11px 14px;
+            border-radius: 10px;
+            font-size: 0.88rem;
+            font-weight: 500;
+            margin-bottom: 1.1rem;
+        }
+
+        .status-banner.success {
+            display: block;
+            background: #dcfce7;
+            color: #166534;
+            border: 1px solid #bbf7d0;
+        }
+
+        .status-banner.error {
+            display: block;
+            background: #fee2e2;
+            color: #991b1b;
+            border: 1px solid #fecaca;
+        }
+
+        @media (max-width: 820px) {
+            .profile-grid {
+                grid-template-columns: 1fr;
+            }
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html" class="logo-link">
+                <i class="fa-solid fa-heart-pulse"></i> VetCare <span class="logo-plus">Pro</span>
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pets.html">My Pets</a></li>
+            <li><a href="appointments.html">Appointments</a></li>
+            <li><a href="profile.html" class="active">Profile</a></li>
+            <li><a href="#" id="logout-btn" style="color: var(--highlight-color); font-weight: 600;">Logout</a></li>
+        </ul>
+    </nav>
+
+    <main class="profile-page">
+        <div class="profile-header-bar">
+            <div>
+                <h1>My Profile</h1>
+                <p>Manage your personal details and profile photo</p>
+            </div>
+            <a href="index.html" class="back-home-link">
+                <i class="fa-solid fa-arrow-left"></i> Back to Home
+            </a>
+        </div>
+
+        <div id="statusBanner" class="status-banner"></div>
+
+        <div class="profile-grid">
+            <!-- Left: Profile Photo Card -->
+            <div class="profile-card avatar-section">
+                <div class="profile-avatar-lg" id="avatarPreview">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <h2 id="summaryName">Loading...</h2>
+                <p class="user-email-label" id="summaryEmail">...</p>
+
+                <div class="photo-actions">
+                    <label class="file-upload-label">
+                        <i class="fa-solid fa-camera"></i>
+                        <span id="fileNameLabel">Choose Profile Photo</span>
+                        <input type="file" id="photoInput" accept="image/*">
+                    </label>
+                    <button type="button" id="savePhotoBtn" class="btn-save-photo" disabled>
+                        <i class="fa-solid fa-cloud-arrow-up"></i> Save Photo
+                    </button>
+                    <button type="button" id="removePhotoBtn" class="btn-remove-photo" style="display: none;">
+                        <i class="fa-solid fa-trash"></i> Remove Photo
+                    </button>
+                </div>
+
+                <div class="quick-links">
+                    <a href="pets.html"><span><i class="fa-solid fa-paw"></i> My Pets</span> <i class="fa-solid fa-chevron-right"></i></a>
+                    <a href="appointments.html"><span><i class="fa-solid fa-calendar-check"></i> My Appointments</span> <i class="fa-solid fa-chevron-right"></i></a>
+                    <a href="#" id="profile-logout-btn" style="color: #dc2626; background: #fee2e2; font-weight: 600;"><span><i class="fa-solid fa-right-from-bracket"></i> Logout</span> <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Right: User Details Form -->
+            <div class="profile-card">
+                <h3 class="form-card-title">Personal Information</h3>
+                <form id="profileForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="nameInput">Full Name</label>
+                            <input type="text" id="nameInput" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="emailInput">Email Address</label>
+                            <input type="email" id="emailInput" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phoneInput">Phone Number</label>
+                            <input type="tel" id="phoneInput" placeholder="e.g. +91 98765 43210">
+                        </div>
+                        <div class="form-group">
+                            <label for="addressInput">Address</label>
+                            <input type="text" id="addressInput" placeholder="City, State">
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="bioInput">About / Pet Care Notes</label>
+                            <textarea id="bioInput" rows="4" placeholder="Tell us a little about you and your pets..."></textarea>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn-main" id="saveDetailsBtn">
+                            <i class="fa-solid fa-floppy-disk"></i> Save Changes
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const token = localStorage.getItem('token');
+        if (!token) {
+            window.location.href = 'login.html';
+        }
+
+        const statusBanner = document.getElementById('statusBanner');
+        const avatarPreview = document.getElementById('avatarPreview');
+        const summaryName = document.getElementById('summaryName');
+        const summaryEmail = document.getElementById('summaryEmail');
+        const nameInput = document.getElementById('nameInput');
+        const emailInput = document.getElementById('emailInput');
+        const phoneInput = document.getElementById('phoneInput');
+        const addressInput = document.getElementById('addressInput');
+        const bioInput = document.getElementById('bioInput');
+        const photoInput = document.getElementById('photoInput');
+        const fileNameLabel = document.getElementById('fileNameLabel');
+        const savePhotoBtn = document.getElementById('savePhotoBtn');
+        const removePhotoBtn = document.getElementById('removePhotoBtn');
+
+        let selectedBase64Photo = null;
+
+        function showStatus(message, type) {
+            statusBanner.textContent = message;
+            statusBanner.className = `status-banner ${type}`;
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderAvatar(photoUrl) {
+            if (photoUrl) {
+                avatarPreview.innerHTML = `<img src="${photoUrl}" alt="Profile Photo">`;
+                removePhotoBtn.style.display = 'block';
+            } else {
+                avatarPreview.innerHTML = '<i class="fa-solid fa-user"></i>';
+                removePhotoBtn.style.display = 'none';
+            }
+        }
+
+        async function loadProfile() {
+            const cachedName = localStorage.getItem('userName');
+            const cachedEmail = localStorage.getItem('userEmail');
+            const cachedPhoto = localStorage.getItem('userPhoto');
+
+            if (cachedName) {
+                summaryName.textContent = cachedName;
+                nameInput.value = cachedName;
+            }
+            if (cachedEmail) {
+                summaryEmail.textContent = cachedEmail;
+                emailInput.value = cachedEmail;
+            }
+            if (cachedPhoto) {
+                renderAvatar(cachedPhoto);
+            }
+
+            try {
+                const res = await fetch('/api/profile', {
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+                if (res.status === 401) {
+                    localStorage.removeItem('token');
+                    window.location.href = 'login.html';
+                    return;
+                }
+                if (!res.ok) throw new Error('Failed to load profile');
+
+                const data = await res.json();
+                if (data.user) {
+                    summaryName.textContent = data.user.name || 'User';
+                    summaryEmail.textContent = data.user.email || '';
+                    nameInput.value = data.user.name || '';
+                    emailInput.value = data.user.email || '';
+                    if (data.user.name) localStorage.setItem('userName', data.user.name);
+                    if (data.user.email) localStorage.setItem('userEmail', data.user.email);
+                }
+                if (data.profile) {
+                    phoneInput.value = data.profile.phone || '';
+                    addressInput.value = data.profile.address || '';
+                    bioInput.value = data.profile.bio || '';
+                    renderAvatar(data.profile.photo || '');
+                    if (data.profile.photo) {
+                        localStorage.setItem('userPhoto', data.profile.photo);
+                    } else {
+                        localStorage.removeItem('userPhoto');
+                    }
+                }
+            } catch (err) {
+                console.error(err);
+                showStatus('Could not load profile details from server.', 'error');
+            }
+        }
+
+        photoInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            fileNameLabel.textContent = file.name;
+            const reader = new FileReader();
+            reader.onload = (event) => {
+                selectedBase64Photo = event.target.result;
+                renderAvatar(selectedBase64Photo);
+                savePhotoBtn.disabled = false;
+            };
+            reader.readAsDataURL(file);
+        });
+
+        savePhotoBtn.addEventListener('click', async () => {
+            if (!selectedBase64Photo) return;
+            savePhotoBtn.disabled = true;
+            try {
+                const res = await fetch('/api/profile/photo', {
+                    method: 'PUT',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': `Bearer ${token}`
+                    },
+                    body: JSON.stringify({ photo: selectedBase64Photo })
+                });
+
+                if (!res.ok) throw new Error('Failed to update photo');
+
+                localStorage.setItem('userPhoto', selectedBase64Photo);
+                selectedBase64Photo = null;
+                fileNameLabel.textContent = 'Choose Profile Photo';
+                showStatus('Profile photo updated successfully!', 'success');
+            } catch (err) {
+                console.error(err);
+                savePhotoBtn.disabled = false;
+                showStatus('Failed to update profile photo.', 'error');
+            }
+        });
+
+        removePhotoBtn.addEventListener('click', async () => {
+            try {
+                const res = await fetch('/api/profile/photo', {
+                    method: 'PUT',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': `Bearer ${token}`
+                    },
+                    body: JSON.stringify({ photo: '' })
+                });
+                if (!res.ok) throw new Error('Failed to remove photo');
+
+                selectedBase64Photo = null;
+                photoInput.value = '';
+                fileNameLabel.textContent = 'Choose Profile Photo';
+                savePhotoBtn.disabled = true;
+                localStorage.removeItem('userPhoto');
+                renderAvatar('');
+                showStatus('Profile photo removed.', 'success');
+            } catch (err) {
+                console.error(err);
+                showStatus('Could not remove profile photo.', 'error');
+            }
+        });
+
+        document.getElementById('profileForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const payload = {
+                name: nameInput.value.trim(),
+                email: emailInput.value.trim(),
+                phone: phoneInput.value.trim(),
+                address: addressInput.value.trim(),
+                bio: bioInput.value.trim()
+            };
+
+            if (!payload.name || !payload.email) {
+                showStatus('Name and email are required.', 'error');
+                return;
+            }
+
+            try {
+                const res = await fetch('/api/profile/update', {
+                    method: 'PUT',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': `Bearer ${token}`
+                    },
+                    body: JSON.stringify(payload)
+                });
+                if (!res.ok) throw new Error('Failed to update profile');
+
+                summaryName.textContent = payload.name;
+                summaryEmail.textContent = payload.email;
+                localStorage.setItem('userName', payload.name);
+                localStorage.setItem('userEmail', payload.email);
+                showStatus('Profile details saved successfully!', 'success');
+            } catch (err) {
+                console.error(err);
+                showStatus('Failed to save profile details.', 'error');
+            }
+        });
+
+        function handleLogout(e) {
+            e.preventDefault();
+            localStorage.removeItem('token');
+            localStorage.removeItem('userName');
+            localStorage.removeItem('userEmail');
+            localStorage.removeItem('userPhoto');
+            localStorage.removeItem('adminName');
+            localStorage.removeItem('adminEmail');
+            window.location.href = 'login.html';
+        }
+
+        document.getElementById('logout-btn').addEventListener('click', handleLogout);
+        document.getElementById('profile-logout-btn').addEventListener('click', handleLogout);
+
+        document.addEventListener('DOMContentLoaded', loadProfile);
+    </script>
+</body>
+</html>
