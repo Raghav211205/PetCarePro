@@ -16,7 +16,7 @@ const AddAppointment = () => {
         return;
       }
 
-      const response = await fetch("https://petcarepro-backend.onrender.com/", {
+      const response = await fetch("https://petcarepro-backend.onrender.com/api/appointments", {
         headers: {
           Authorization: token,
         },
