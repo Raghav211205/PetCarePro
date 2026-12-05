@@ -8,8 +8,17 @@ require('dotenv').config({ path: path.join(__dirname, '.env') });
 const app = express();
 const port = process.env.PORT || 3000;
 
-// Connect to database
-connectDB();
+// Connect to database (safe for both local and serverless)
+connectDB().catch(() => {});
+
+app.use('/api', async (req, res, next) => {
+    try {
+        await connectDB();
+        next();
+    } catch (error) {
+        res.status(500).json({ message: 'Database connection failed' });
+    }
+});
 
 // Middleware to parse incoming requests
 app.use(cors());
@@ -44,9 +53,13 @@ function getLocalNetworkIP() {
     return 'localhost';
 }
 
-app.listen(port, '0.0.0.0', () => {
-    const networkIP = getLocalNetworkIP();
-    console.log(`PetCare-Pro app is running:`);
-    console.log(`  Local:   http://localhost:${port}`);
-    console.log(`  Phone:   http://${networkIP}:${port}`);
-});
+if (!process.env.VERCEL && require.main === module) {
+    app.listen(port, '0.0.0.0', () => {
+        const networkIP = getLocalNetworkIP();
+        console.log(`PetCare-Pro app is running:`);
+        console.log(`  Local:   http://localhost:${port}`);
+        console.log(`  Phone:   http://${networkIP}:${port}`);
+    });
+}
+
+module.exports = app;
