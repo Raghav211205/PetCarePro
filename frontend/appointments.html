@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="css/appointment.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 </head>
 <body>
     <nav class="navbar">
@@ -48,6 +49,7 @@
 
         <div class="add-appointment-form">
             <h3>Book a New Appointment</h3>
+            <div id="paymentStatus" style="display: none; padding: 10px 14px; border-radius: 10px; margin-bottom: 14px; font-size: 0.9rem; font-weight: 500;"></div>
             <form id="addAppointmentForm">
                 <select name="pet" required>
                     <option value="">Select a Pet</option>
@@ -55,7 +57,11 @@
                 </select>
                 <input type="date" name="date" required>
                 <textarea name="reason" placeholder="Reason for appointment" required></textarea>
-                <button type="submit" class="btn-main">Book Appointment</button>
+                <div style="display: flex; justify-content: space-between; align-items: center; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 10px 14px; margin-bottom: 14px; font-size: 0.92rem;">
+                    <span style="color: #475569; font-weight: 500;"><i class="fa-solid fa-indian-rupee-sign" style="color: var(--primary-color); margin-right: 6px;"></i>Consultation Fee</span>
+                    <strong style="color: var(--primary-color); font-size: 1.05rem;">₹500</strong>
+                </div>
+                <button type="submit" id="bookPayBtn" class="btn-main">Pay ₹500 &amp; Book Appointment</button>
             </form>
         </div>
         <div class="appointments-grid">
@@ -159,10 +165,16 @@
                     appointments.forEach(appointment => {
                         const appointmentCard = document.createElement('div');
                         appointmentCard.classList.add('appointment-card');
+                        const petName = appointment.pet ? appointment.pet.name : 'Pet';
+                        const isPaid = appointment.paymentStatus === 'paid';
+                        const badgeHtml = isPaid
+                            ? `<span style="display:inline-block;margin-top:8px;padding:3px 10px;border-radius:999px;background:#dcfce7;color:#166534;font-size:0.78rem;font-weight:600;"><i class="fa-solid fa-circle-check"></i> Paid • ₹${appointment.amount || 500}</span>`
+                            : '';
                         appointmentCard.innerHTML = `
-                            <h4>${appointment.pet.name}</h4>
+                            <h4>${petName}</h4>
                             <p>Date: ${new Date(appointment.date).toLocaleDateString()}</p>
                             <p>Reason: ${appointment.reason}</p>
+                            ${badgeHtml}
                         `;
                         appointmentsGrid.appendChild(appointmentCard);
                     });
@@ -204,7 +216,18 @@
                 }
             }, true);
 
-            // Handle add appointment form submission
+            // Handle add appointment form submission with Razorpay
+            const paymentStatusEl = document.getElementById('paymentStatus');
+            const bookPayBtn = document.getElementById('bookPayBtn');
+
+            function showPaymentStatus(message, isError = false) {
+                paymentStatusEl.textContent = message;
+                paymentStatusEl.style.display = 'block';
+                paymentStatusEl.style.background = isError ? '#fee2e2' : '#dcfce7';
+                paymentStatusEl.style.color = isError ? '#991b1b' : '#166534';
+                paymentStatusEl.style.border = isError ? '1px solid #fecaca' : '1px solid #bbf7d0';
+            }
+
             addAppointmentForm.addEventListener('submit', async (e) => {
                 e.preventDefault();
                 const currentToken = localStorage.getItem('token');
@@ -213,25 +236,101 @@
                     return;
                 }
 
+                if (typeof Razorpay === 'undefined') {
+                    showPaymentStatus('Razorpay checkout script failed to load. Please refresh the page.', true);
+                    return;
+                }
+
                 const formData = new FormData(addAppointmentForm);
-                const data = Object.fromEntries(formData.entries());
+                const bookingData = Object.fromEntries(formData.entries());
+
+                bookPayBtn.disabled = true;
+                bookPayBtn.textContent = 'Initiating Payment...';
 
                 try {
-                    const response = await fetch('/api/appointments', {
+                    const orderRes = await fetch('/api/appointments/create-order', {
                         method: 'POST',
                         headers: {
                             'Content-Type': 'application/json',
                             'Authorization': `Bearer ${currentToken}`
                         },
-                        body: JSON.stringify(data)
+                        body: JSON.stringify(bookingData)
                     });
-                    if (response.ok) {
-                        location.reload();
-                    } else {
-                        alert('Failed to book appointment');
+
+                    const orderData = await orderRes.json();
+                    if (!orderRes.ok) {
+                        showPaymentStatus(orderData.message || 'Could not create payment order.', true);
+                        bookPayBtn.disabled = false;
+                        bookPayBtn.textContent = 'Pay ₹500 & Book Appointment';
+                        return;
                     }
+
+                    const options = {
+                        key: orderData.keyId,
+                        amount: orderData.amount,
+                        currency: orderData.currency,
+                        name: 'VetCare-Pro',
+                        description: 'Veterinary Appointment Consultation Fee',
+                        order_id: orderData.orderId,
+                        prefill: {
+                            name: localStorage.getItem('userName') || '',
+                            email: localStorage.getItem('userEmail') || ''
+                        },
+                        theme: {
+                            color: '#1A535C'
+                        },
+                        handler: async function (response) {
+                            try {
+                                const verifyRes = await fetch('/api/appointments/verify-payment', {
+                                    method: 'POST',
+                                    headers: {
+                                        'Content-Type': 'application/json',
+                                        'Authorization': `Bearer ${currentToken}`
+                                    },
+                                    body: JSON.stringify({
+                                        ...bookingData,
+                                        razorpay_order_id: response.razorpay_order_id,
+                                        razorpay_payment_id: response.razorpay_payment_id,
+                                        razorpay_signature: response.razorpay_signature
+                                    })
+                                });
+
+                                const verifyData = await verifyRes.json();
+                                if (verifyRes.ok) {
+                                    showPaymentStatus('Payment successful! Appointment booked.', false);
+                                    setTimeout(() => location.reload(), 1000);
+                                } else {
+                                    showPaymentStatus(verifyData.message || 'Payment verification failed.', true);
+                                    bookPayBtn.disabled = false;
+                                    bookPayBtn.textContent = 'Pay ₹500 & Book Appointment';
+                                }
+                            } catch (err) {
+                                console.error('Verification error:', err);
+                                showPaymentStatus('Error verifying payment.', true);
+                                bookPayBtn.disabled = false;
+                                bookPayBtn.textContent = 'Pay ₹500 & Book Appointment';
+                            }
+                        },
+                        modal: {
+                            ondismiss: function () {
+                                bookPayBtn.disabled = false;
+                                bookPayBtn.textContent = 'Pay ₹500 & Book Appointment';
+                            }
+                        }
+                    };
+
+                    const rzp = new Razorpay(options);
+                    rzp.on('payment.failed', function (response) {
+                        showPaymentStatus(response.error?.description || 'Payment failed. Please try again.', true);
+                        bookPayBtn.disabled = false;
+                        bookPayBtn.textContent = 'Pay ₹500 & Book Appointment';
+                    });
+                    rzp.open();
                 } catch (error) {
-                    console.error('Error booking appointment:', error);
+                    console.error('Error initiating Razorpay payment:', error);
+                    showPaymentStatus('Could not connect to server to start payment.', true);
+                    bookPayBtn.disabled = false;
+                    bookPayBtn.textContent = 'Pay ₹500 & Book Appointment';
                 }
             });
         });

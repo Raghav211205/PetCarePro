@@ -1,4 +1,10 @@
+const dns = require("dns");
 const mongoose = require("mongoose");
+
+// Use public DNS locally when ISP/router DNS refuses MongoDB Atlas SRV lookups
+if (!process.env.VERCEL) {
+  dns.setServers(["8.8.8.8", "1.1.1.1"]);
+}
 
 let cachedPromise = null;
 
