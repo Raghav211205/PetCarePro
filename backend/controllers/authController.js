@@ -60,6 +60,42 @@ const registerUser = async (req, res) => {
   }
 };
 
+const MAX_LOGIN_ATTEMPTS = 5;
+const LOCK_DURATION_MS = 5 * 60 * 1000;
+
+async function handleFailedPassword(account, res) {
+  account.failedLoginAttempts = (account.failedLoginAttempts || 0) + 1;
+  if (account.failedLoginAttempts >= MAX_LOGIN_ATTEMPTS) {
+    account.lockUntil = new Date(Date.now() + LOCK_DURATION_MS);
+    await account.save();
+    return res.status(429).json({
+      message: "Too many wrong password attempts. Please try again after 5 minutes.",
+      lockUntil: account.lockUntil,
+      remainingSeconds: Math.ceil(LOCK_DURATION_MS / 1000),
+    });
+  }
+  await account.save();
+  const remainingAttempts = MAX_LOGIN_ATTEMPTS - account.failedLoginAttempts;
+  return res.status(400).json({
+    message: `Wrong password. ${remainingAttempts} attempt${remainingAttempts === 1 ? "" : "s"} remaining.`,
+    remainingAttempts,
+  });
+}
+
+function checkLockout(account, res) {
+  if (account.lockUntil && account.lockUntil > Date.now()) {
+    const remainingSeconds = Math.ceil((account.lockUntil - Date.now()) / 1000);
+    const mins = Math.floor(remainingSeconds / 60);
+    const secs = remainingSeconds % 60;
+    return res.status(429).json({
+      message: `Too many wrong password attempts. Try again in ${mins}m ${secs}s.`,
+      lockUntil: account.lockUntil,
+      remainingSeconds,
+    });
+  }
+  return null;
+}
+
 const loginUser = async (req, res) => {
   try {
     const { email, password } = req.body;
@@ -72,9 +108,22 @@ const loginUser = async (req, res) => {
       return res.status(401).json({ message: "Please verify your email to login." });
     }
 
+    const lockedResponse = checkLockout(user, res);
+    if (lockedResponse) return lockedResponse;
+
+    if (user.lockUntil && user.lockUntil <= Date.now()) {
+      user.failedLoginAttempts = 0;
+      user.lockUntil = null;
+    }
+
     const isMatch = await bcrypt.compare(password, user.password);
 
-    if (!isMatch) return res.status(400).json({ message: "Wrong password" });
+    if (!isMatch) return await handleFailedPassword(user, res);
+
+    user.failedLoginAttempts = 0;
+    user.lockUntil = null;
+    user.lastLogin = new Date();
+    await user.save();
 
     const token = jwt.sign({ id: user._id }, "secretkey");
 
@@ -100,9 +149,21 @@ const loginAdmin = async (req, res) => {
 
     if (!admin) return res.status(400).json({ message: "Admin not found" });
 
+    const lockedResponse = checkLockout(admin, res);
+    if (lockedResponse) return lockedResponse;
+
+    if (admin.lockUntil && admin.lockUntil <= Date.now()) {
+      admin.failedLoginAttempts = 0;
+      admin.lockUntil = null;
+    }
+
     const isMatch = await bcrypt.compare(password, admin.password);
 
-    if (!isMatch) return res.status(400).json({ message: "Wrong password" });
+    if (!isMatch) return await handleFailedPassword(admin, res);
+
+    admin.failedLoginAttempts = 0;
+    admin.lockUntil = null;
+    await admin.save();
 
     const token = jwt.sign({ id: admin._id, isAdmin: true }, "secretkey");
 

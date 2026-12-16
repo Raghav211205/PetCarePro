@@ -1,18 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Dashboard - Messages</title>
     <link rel="stylesheet" href="css/admin-dashboard.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
+
 <body>
     <input type="checkbox" id="sidebar-toggle">
     <div class="sidebar">
         <div class="logo">
-            <h2>VetCare-Pro Admin</h2>
+            <h2>PetCare-Pro Admin</h2>
         </div>
         <ul class="nav">
             <li><a href="admin-dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
@@ -72,15 +75,21 @@
         document.addEventListener('DOMContentLoaded', async () => {
             const token = sessionStorage.getItem('token');
             if (!token) {
-                window.location.href = 'admin-login.html';
+                window.location.replace('admin-login.html');
+                return;
             }
+            window.addEventListener('pageshow', () => {
+                if (!sessionStorage.getItem('token')) {
+                    window.location.replace('admin-login.html');
+                }
+            });
 
             const logoutBtn = document.getElementById('logout-btn');
             logoutBtn.addEventListener('click', () => {
                 sessionStorage.removeItem('token');
                 sessionStorage.removeItem('adminName');
                 sessionStorage.removeItem('adminEmail');
-                window.location.href = 'admin-login.html';
+                window.location.replace('admin-login.html');
             });
 
             const searchInput = document.getElementById('search-input');
@@ -97,7 +106,7 @@
                     }
                 });
             });
-            
+
             // Fetch admin user info
             try {
                 const response = await fetch('/api/auth/admin-user', {
@@ -162,4 +171,5 @@
         });
     </script>
 </body>
+
 </html>

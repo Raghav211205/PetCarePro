@@ -28,7 +28,7 @@
 <div id="auth-message" style="display: none; padding: 10px; border-radius: 5px; margin-bottom: 15px; text-align: center; font-size: 14px;"></div>
 
 <!-- LOGIN -->
-<form class="form login-form" id="loginForm">
+<form class="form login-form" id="loginForm" autocomplete="off">
 
 <h2>Welcome Admin 👋</h2>
 
@@ -90,6 +90,7 @@ Shop smart. Adopt love. Deliver happiness.
             const result = await response.json();
             
             if (response.ok) {
+                localStorage.removeItem('adminLoginLockUntil');
                 // Redirect to homepage on successful login
                 sessionStorage.setItem('token', result.token);
                 if (result.admin) {
@@ -109,11 +110,79 @@ Shop smart. Adopt love. Deliver happiness.
                 msgDiv.style.backgroundColor = '#f8d7da';
                 msgDiv.style.color = '#721c24';
                 msgDiv.textContent = result.message || 'Invalid email or password.';
+                if (response.status === 429 && result.lockUntil) {
+                    const lockTs = new Date(result.lockUntil).getTime();
+                    localStorage.setItem('adminLoginLockUntil', String(lockTs));
+                    startAdminLockCountdown(lockTs);
+                }
             }
         } catch (error) {
             console.error('Error:', error);
             alert('Could not connect to the server. Is the backend running?');
         }
+    });
+
+    function clearAdminLoginForm() {
+        const form = document.getElementById('loginForm');
+        if (form) form.reset();
+        document.querySelectorAll('#loginForm input').forEach(input => {
+            input.value = '';
+        });
+    }
+
+    let adminLockTimer = null;
+
+    function startAdminLockCountdown(lockUntilTs) {
+        const loginBtn = document.querySelector('#loginForm button[type="submit"]');
+        if (adminLockTimer) clearInterval(adminLockTimer);
+
+        function tick() {
+            const diffSec = Math.ceil((lockUntilTs - Date.now()) / 1000);
+            if (diffSec <= 0) {
+                clearInterval(adminLockTimer);
+                adminLockTimer = null;
+                localStorage.removeItem('adminLoginLockUntil');
+                if (loginBtn) {
+                    loginBtn.disabled = false;
+                    loginBtn.style.opacity = '';
+                }
+                msgDiv.style.display = 'none';
+                return;
+            }
+            const mins = Math.floor(diffSec / 60);
+            const secs = diffSec % 60;
+            msgDiv.style.display = 'block';
+            msgDiv.style.backgroundColor = '#f8d7da';
+            msgDiv.style.color = '#721c24';
+            msgDiv.textContent = `Too many wrong password attempts. Try again in ${mins}m ${secs}s.`;
+            if (loginBtn) {
+                loginBtn.disabled = true;
+                loginBtn.style.opacity = '0.6';
+            }
+        }
+
+        tick();
+        adminLockTimer = setInterval(tick, 1000);
+    }
+
+    function restoreAdminLock() {
+        const saved = Number(localStorage.getItem('adminLoginLockUntil') || 0);
+        if (saved > Date.now()) {
+            startAdminLockCountdown(saved);
+        } else {
+            localStorage.removeItem('adminLoginLockUntil');
+        }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+        clearAdminLoginForm();
+        setTimeout(clearAdminLoginForm, 50);
+        restoreAdminLock();
+    });
+    window.addEventListener('pageshow', () => {
+        clearAdminLoginForm();
+        setTimeout(clearAdminLoginForm, 50);
+        restoreAdminLock();
     });
 </script>
 

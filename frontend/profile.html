@@ -414,8 +414,13 @@
     <script>
         const token = localStorage.getItem('token');
         if (!token) {
-            window.location.href = 'login.html';
+            window.location.replace('login.html');
         }
+        window.addEventListener('pageshow', () => {
+            if (!localStorage.getItem('token')) {
+                window.location.replace('login.html');
+            }
+        });
 
         const statusBanner = document.getElementById('statusBanner');
         const avatarPreview = document.getElementById('avatarPreview');
@@ -613,7 +618,7 @@
             localStorage.removeItem('userPhoto');
             localStorage.removeItem('adminName');
             localStorage.removeItem('adminEmail');
-            window.location.href = 'login.html';
+            window.location.replace('login.html');
         }
 
         document.getElementById('logout-btn').addEventListener('click', handleLogout);

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,13 +8,15 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/appointment.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
     <nav class="navbar">
-        <div class="logo"> 
+        <div class="logo">
             <a href="index.html">
-            <i class="fa-solid fa-heart-pulse"></i> VetCare <span class="logo-plus">Plus</span>
+                <i class="fa-solid fa-heart-pulse"></i> PetCare <span class="logo-plus">Plus</span>
             </a>
         </div>
         <ul class="nav-links">
@@ -23,7 +26,7 @@
             <li><a href="index.html#about">About</a></li>
             <li><a href="index.html#contact">Contact</a></li>
             <li><a href="appointments.html" onclick="checkNavAuth(event)">Appointments</a></li>
-            
+
             <li class="profile-dropdown">
                 <div class="profile-trigger" onclick="toggleProfileMenu()">
                     <div class="user-avatar" id="header-avatar">
@@ -34,18 +37,23 @@
                 </div>
                 <div class="dropdown-menu" id="profileMenu">
                     <div class="menu-header">
-                        <p id="dropdown-name" style="font-weight: 600; color: var(--text-color); margin: 0; font-size: 0.95rem; text-transform: none; letter-spacing: normal;">Loading...</p>
-                        <p id="dropdown-email" style="text-transform: none; margin: 2px 0 0 0; color: #94a3b8; font-size: 0.8rem; letter-spacing: normal;">loading...</p>
+                        <p id="dropdown-name"
+                            style="font-weight: 600; color: var(--text-color); margin: 0; font-size: 0.95rem; text-transform: none; letter-spacing: normal;">
+                            Loading...</p>
+                        <p id="dropdown-email"
+                            style="text-transform: none; margin: 2px 0 0 0; color: #94a3b8; font-size: 0.8rem; letter-spacing: normal;">
+                            loading...</p>
                     </div>
                     <div class="menu-divider"></div>
-                    <a href="#" id="logout-btn" class="logout-link"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+                    <a href="#" id="logout-btn" class="logout-link"><i class="fa-solid fa-right-from-bracket"></i>
+                        Logout</a>
                 </div>
             </li>
         </ul>
     </nav>
     <main class="container">
         <h2 class="section-title">My Pets</h2>
-    
+
         <div class="add-pet-form">
             <h3>Add a New Pet</h3>
             <form id="addPetForm">
@@ -66,10 +74,16 @@
             const storedName = localStorage.getItem('userName') || localStorage.getItem('adminName');
             const storedEmail = localStorage.getItem('userEmail') || localStorage.getItem('adminEmail');
             const storedPhoto = localStorage.getItem('userPhoto');
-            
+
             if (!token) {
-                window.location.href = 'login.html';
+                window.location.replace('login.html');
+                return;
             }
+            window.addEventListener('pageshow', () => {
+                if (!localStorage.getItem('token')) {
+                    window.location.replace('login.html');
+                }
+            });
 
             // Pre-fill profile display
             if (storedName) {
@@ -116,7 +130,7 @@
                 localStorage.removeItem('userPhoto');
                 localStorage.removeItem('adminName');
                 localStorage.removeItem('adminEmail');
-                window.location.href = 'login.html';
+                window.location.replace('login.html');
             });
 
             const petsGrid = document.querySelector('.pets-grid');
@@ -195,7 +209,7 @@
         }
 
         // Close dropdown when clicking outside
-        window.onclick = function(event) {
+        window.onclick = function (event) {
             if (!event.target.closest('.profile-dropdown')) {
                 const menu = document.getElementById("profileMenu");
                 if (menu) menu.classList.remove("show");
@@ -206,4 +220,5 @@
         }
     </script>
 </body>
+
 </html>

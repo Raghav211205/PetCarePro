@@ -1,0 +1,1897 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 36 0 R 38 0 R 40 0 R] /Count 18 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 302 >>
+stream
+0.102 0.325 0.361 rg
+BT /F2 18 Tf 48 785 Td (VetCare-Pro \(PetCare-Pro\) - Comprehensive Academic Project Report) Tj ET
+0.306 0.804 0.769 RG 2 w
+48 775 m 547 775 l S
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 1 of 18) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3012 >>
+stream
+0.945 0.961 0.976 rg
+48 773 499 22 re f
+0.306 0.804 0.769 rg
+48 773 4 22 re f
+0.102 0.325 0.361 rg
+BT /F2 13.5 Tf 58 779 Td (1. Certificate) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 747 Td (BONAFIDE CERTIFICATE) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 722.5 Td (This is to certify that the major project work entitled:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 698 Td ("VetCare-Pro \(PetCare-Pro\): Full-Stack Veterinary & Pet Care Management System") Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 673.5 Td (is a bonafide record of independent project work carried out by:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 649 Td (- [Student Name 1] - Roll No: [Roll No 1]) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 632.5 Td (- [Student Name 2] - Roll No: [Roll No 2]) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 610 Td (in partial fulfillment of the requirements for the award of the degree of [Bachelor of) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 595.5 Td (Engineering / Bachelor of Technology / MCA / B.Sc. IT] in [Branch / Department Name] from) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 581 Td ([College / University Name], during the academic year [2025-2026].) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 556.5 Td (The project has been evaluated and found to satisfy the academic standards of design,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 542 Td (implementation, testing, and documentation prescribed by the institution.) Tj ET
+0.102 0.325 0.361 rg
+48 491.5 499 20 re f
+0.82 0.86 0.90 RG 0.5 w
+48 491.5 499 20 re S
+1 1 1 rg
+BT /F2 8.5 Tf 53 499.5 Td (Internal Project Guide) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 219.33333333333334 499.5 Td (Head of Department) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 385.6666666666667 499.5 Td (External Examiner) Tj ET
+0.965 0.975 0.985 rg
+48 471.5 499 20 re f
+0.82 0.86 0.90 RG 0.5 w
+48 471.5 499 20 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 479.5 Td ([Guide Name]) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 479.5 Td ([HOD Name]) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 479.5 Td ([Examiner Name]) Tj ET
+0.82 0.86 0.90 RG 0.5 w
+48 439.5 499 32 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 459.5 Td (Assistant / Associate) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 447.5 Td (Professor) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 459.5 Td (Professor & Head) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 459.5 Td (External Reviewer) Tj ET
+0.965 0.975 0.985 rg
+48 419.5 499 20 re f
+0.82 0.86 0.90 RG 0.5 w
+48 419.5 499 20 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 427.5 Td (Dept. of [Department Name]) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 427.5 Td (Dept. of [Department Name]) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 427.5 Td ([Institution / Organization]) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 387.5 Td (Place: [City]) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 369 Td (Date: [Submission Date]) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 2 of 18) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 2863 >>
+stream
+0.945 0.961 0.976 rg
+48 773 499 22 re f
+0.306 0.804 0.769 rg
+48 773 4 22 re f
+0.102 0.325 0.361 rg
+BT /F2 13.5 Tf 58 779 Td (2. Acknowledgement) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 747 Td (The successful completion of VetCare-Pro \(PetCare-Pro\) would not have been possible without) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 732.5 Td (the guidance, encouragement, and institutional support we received throughout the course of) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 718 Td (this project.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 693.5 Td (First and foremost, we express our deepest gratitude to our project guide, [Guide Name], for) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 679 Td (their invaluable mentorship, insightful feedback, and patience during every stage of the) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 664.5 Td (software development lifecycle-from initial problem formulation and database schema design) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 650 Td (to payment gateway integration, debugging, and final verification. Their insistence on clean) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 635.5 Td (code structure, security best practices, and thorough testing shaped the quality of this) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 621 Td (application.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 596.5 Td (We extend our sincere thanks to [HOD Name], Head of the Department of [Department Name], and) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 582 Td ([Principal / Dean Name], Principal of [College / University Name], for providing the) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 567.5 Td (laboratory infrastructure, computing resources, and supportive academic environment needed) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 553 Td (to execute this work.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 528.5 Td (We are also grateful to all faculty members and technical lab assistants of the [Department) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 514 Td (Name] department for their timely assistance and constructive suggestions during) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 499.5 Td (intermediate project reviews.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 475 Td (Finally, we thank our classmates, friends, and families for their constant moral support,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 460.5 Td (encouragement, and feedback during user interface testing, which helped us refine) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 446 Td (VetCare-Pro into a practical, user-friendly veterinary management platform.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 421.5 Td ([Student Name\(s\)]) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 403 Td ([Department Name]) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 384.5 Td ([College / University Name]) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 3 of 18) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 4368 >>
+stream
+0.945 0.961 0.976 rg
+48 773 499 22 re f
+0.306 0.804 0.769 rg
+48 773 4 22 re f
+0.102 0.325 0.361 rg
+BT /F2 13.5 Tf 58 779 Td (3. Abstract) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 747 Td (VetCare-Pro \(PetCare-Pro\) is a full-stack veterinary clinic and pet care management web) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 732.5 Td (application engineered to streamline pet health record keeping, appointment scheduling,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 718 Td (online consultation payments, and clinic administration. Modern pet owners increasingly) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 703.5 Td (expect digital self-service portals for booking veterinary visits, while small and mid-sized) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 689 Td (veterinary clinics often struggle with manual paper registers, phone-based scheduling,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 674.5 Td (unverified bookings, and scattered inquiry tracking.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 650 Td (To address these challenges, VetCare-Pro is built on a cohesive three-tier web architecture) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 635.5 Td (powered by Node.js, Express.js \(^5.2.1\), MongoDB Atlas \(Mongoose ^9.3.0\), and a responsive) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 621 Td (HTML5/CSS3/Vanilla JavaScript frontend. The backend exposes modular RESTful APIs under) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 606.5 Td (/api/auth, /api/pets, /api/appointments, /api/profile, and /api/get-in-touch, protected by) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 592 Td (stateless JSON Web Token \(JWT\) authentication \(authMiddleware.js\) and salted bcryptjs) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 577.5 Td (password hashing.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 553 Td (User onboarding and account recovery are secured through 6-digit email OTP verification and) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 538.5 Td (OTP-based password reset powered by Nodemailer. Once authenticated, pet owners can register) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 524 Td (and manage multiple pet profiles \(Pet schema: name, species/type, breed, age\), customize) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 509.5 Td (their personal profile and upload/remove a profile photo \(Profile schema: photo, phone,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 495 Td (address, bio\), and book veterinary appointments \(Appointment schema\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 470.5 Td (A key highlight of the system is the integration of the Razorpay Payment Gateway into the) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 456 Td (appointment booking workflow. When a user books a consultation, the backend generates a) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 441.5 Td (server-controlled order \(Rs.500 / 50000 paise\) via the Razorpay Orders API, launches the) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 427 Td (Razorpay Checkout modal on the client, and verifies the returned razorpay_signature on the) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 412.5 Td (server using HMAC-SHA256 and constant-time comparison \(crypto.timingSafeEqual\) before) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 398 Td (persisting the appointment as paid.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 373.5 Td (For clinic staff, VetCare-Pro provides a dedicated, role-separated Admin Panel) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 359 Td (\(admin-dashboard.html, admin-users.html, admin-pets.html, admin-appointments.html, and) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 344.5 Td (admin-messages.html\) backed by database-stored admin credentials. Administrators can monitor) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 330 Td (real-time KPI counts, filter records via live search, and manage users, pets, appointments,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 315.5 Td (and "Get In Touch" inquiries. The application is configured for both local development) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 301 Td (\(nodemon\) and cloud deployment \(Vercel Serverless Functions via vercel.json and) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 286.5 Td (api/index.js, or Render Web Services\), with zero production dependency vulnerabilities) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 272 Td (verified via npm audit --omit=dev.) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 4 of 18) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 5271 >>
+stream
+0.945 0.961 0.976 rg
+48 773 499 22 re f
+0.306 0.804 0.769 rg
+48 773 4 22 re f
+0.102 0.325 0.361 rg
+BT /F2 13.5 Tf 58 779 Td (4. Chapter 1: Introduction) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 747 Td (1.1 Background) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 729 Td (Over the past decade, pet ownership has grown significantly, transforming pets into integral) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 714.5 Td (family members whose health, nutrition, grooming, and emergency medical needs require) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 700 Td (regular professional attention. Consequently, veterinary clinics and pet care centers handle) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 685.5 Td (a high daily volume of consultations, vaccinations, diagnostic checkups, grooming sessions,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 671 Td (and boarding inquiries.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 646.5 Td (Despite this growth, a large number of local and independent veterinary clinics still) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 632 Td (operate using traditional manual workflows-handwritten appointment diaries, phone-call) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 617.5 Td (scheduling, physical file folders for pet histories, and cash or unlinked UPI transfers at) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 603 Td (the reception desk. As client volume increases, these manual processes become error-prone,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 588.5 Td (time-consuming, and difficult to audit. Pet owners also face inconvenience when they cannot) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 574 Td (check or book appointments outside clinic hours or maintain a centralized record of their) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 559.5 Td (pets.) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 535 Td (1.2 Problem Statement) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 517 Td (The core problem addressed by VetCare-Pro \(PetCare-Pro\) is the absence of an affordable,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 502.5 Td (unified, and secure digital platform tailored for veterinary clinics and pet owners.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 488 Td (Specifically:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 469.5 Td (1. Fragmented Pet & Booking Records: Pet owners have no self-service portal to register) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 455 Td (multiple pets and link appointments directly to each pet's profile.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 438.5 Td (2. Unverified Bookings & Manual Payments: Clinics accepting verbal or form-based) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 424 Td (bookings suffer from no-shows and manual payment reconciliation because consultation) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 409.5 Td (fees are not collected and cryptographically verified at booking time.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 393 Td (3. Weak Identity & Recovery Flows: Many basic web portals omit email verification or) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 378.5 Td (secure password recovery, exposing accounts to spam or lockout.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 362 Td (4. Cluttered Administrative Oversight: Clinic administrators lack a clean, centralized) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 347.5 Td (dashboard to view live counts of users, pets, appointments, and customer messages or) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 333 Td (remove outdated records.) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 310.5 Td (1.3 Motivation) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 292.5 Td (The motivation behind building VetCare-Pro stems from three practical goals:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 274 Td (- Convenience for Pet Owners: Enable 24/7 online appointment booking, pet profile) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 259.5 Td (management, profile photo customization, and one-tap emergency calling \(tel:8275907823\)) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 245 Td (from any desktop or mobile browser.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 228.5 Td (- Financial & Data Integrity: Integrate a real-world payment gateway \(Razorpay\) with) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 214 Td (strict server-side HMAC-SHA256 signature verification so that every paid appointment in) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 199.5 Td (the database corresponds to an authentic, verified transaction.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 183 Td (- Operational Clarity for Admins: Design a clean, modern Admin Panel that separates) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 168.5 Td (summary KPIs from detailed management tables, replacing ad-hoc spreadsheets with) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 154 Td (structured CRUD operations.) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 131.5 Td (1.4 Objectives) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 113.5 Td (The primary objectives of the project are:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 95 Td (1. Implement Secure Role-Based Authentication: Support user registration with 6-digit) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 80.5 Td (email OTP verification, JWT-based session authentication, OTP password recovery, and) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 5 of 18) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 3959 >>
+stream
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 785 Td (database-backed admin login \(User and Admin models\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 768.5 Td (2. Develop Pet & User Profile Management: Allow users to create and manage pet records) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 754 Td (\(pets.html\) and edit their personal details and profile photo \(profile.html\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 737.5 Td (3. Integrate Razorpay Online Payments: Build server-side order creation \(POST) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 723 Td (/api/appointments/create-order\) and cryptographic payment verification \(POST) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 708.5 Td (/api/appointments/verify-payment\) in the appointment booking flow \(appointments.html\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 692 Td (4. Create a Clean Admin Panel: Provide a responsive dashboard \(admin-dashboard.html\)) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 677.5 Td (with live KPIs, recent activity cards, search filtering, and dedicated management views) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 663 Td (for users, pets, appointments, and inquiries.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 646.5 Td (5. Ensure Production & Cloud Readiness: Configure connection caching) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 632 Td (\(backend/config/db.js\), .gitignore secret hygiene, and Vercel/Render deployment) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 617.5 Td (compatibility with zero production vulnerabilities.) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 595 Td (1.5 Scope) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 577 Td (- Within Scope:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 560.5 Td (- Responsive public landing page \(index.html\) featuring animated branding \(VetCare Pro /) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 546 Td (PetCare Pro\), service cards, medical care overview, emergency banner \(tel:8275907823\),) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 531.5 Td (and "Get In Touch" inquiry form.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 515 Td (- Full user authentication lifecycle \(registration, OTP verification, login,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 500.5 Td (forgot/reset password\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 484 Td (- User profile & photo management \(profile.html + /api/profile/*\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 467.5 Td (- Pet CRUD \(pets.html + /api/pets/*\) and Razorpay-enabled appointment booking) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 453 Td (\(appointments.html + /api/appointments/*\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 436.5 Td (- Dedicated Admin Panel \(admin-login.html, admin-register.html, admin-dashboard.html,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 422 Td (admin-users.html, admin-pets.html, admin-appointments.html, admin-messages.html\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 405.5 Td (- Outside Scope \(Future Enhancements\):) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 389 Td (- Real-time video tele-consultation, automated SMS/WhatsApp reminders, and full) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 374.5 Td (e-commerce pharmacy cart checkout.) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 352 Td (1.6 Selected Technical and Application Domain) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 334 Td (- Application Domain: Veterinary Healthcare & Pet Care Service Management \(Healthtech /) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 319.5 Td (Digital Clinic Operations\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 303 Td (- Technical Domain: Full-Stack Web Application Development using RESTful APIs) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 288.5 Td (\(Express.js\), NoSQL Document Storage \(MongoDB Atlas + Mongoose\), Cryptographic Payment) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 274 Td (Verification \(Razorpay + Node crypto\), and Responsive Frontend Design.) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 6 of 18) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 7413 >>
+stream
+0.945 0.961 0.976 rg
+48 773 499 22 re f
+0.306 0.804 0.769 rg
+48 773 4 22 re f
+0.102 0.325 0.361 rg
+BT /F2 13.5 Tf 58 779 Td (5. Chapter 2: Literature Survey / Existing Systems) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 747 Td (2.1 Related Work) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 729 Td (A review of existing veterinary and appointment management solutions reveals three broad) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 714.5 Td (categories currently in use:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 690 Td (1. Manual Registers & Phone-Based Scheduling:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 673.5 Td (Many neighborhood veterinary clinics continue to use physical appointment books or basic) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 659 Td (spreadsheets. While familiar to staff, this approach offers no self-service access for pet) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 644.5 Td (owners, makes searching past bookings slow, and provides no automated way to collect) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 630 Td (consultation fees upfront.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 611.5 Td (2. Generic Appointment & Form Builders \(e.g., Google Forms, Calendly\):) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 595 Td (Some clinics adopt generic form or calendar tools to collect booking requests online.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 580.5 Td (However, these tools are domain-agnostic-they do not maintain persistent pet profiles) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 566 Td (\(species, breed, age\), do not integrate natively with user dashboards, and typically lack) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 551.5 Td (built-in Indian payment verification tied to database records.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 533 Td (3. Enterprise Veterinary Practice Management Systems \(e.g., ezyVet, Vetspire\):) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 516.5 Td (Large multi-branch veterinary hospitals use commercial cloud ERPs that bundle electronic) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 502 Td (medical records, billing, lab integrations, and inventory. While comprehensive, these) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 487.5 Td (platforms carry high recurring licensing costs, complex onboarding, and heavy UIs that are) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 473 Td (overkill for smaller clinics.) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 448.5 Td (2.2 Comparison with Existing Solutions) Tj ET
+0.102 0.325 0.361 rg
+48 398.5 499 32 re f
+0.82 0.86 0.90 RG 0.5 w
+48 398.5 499 32 re S
+1 1 1 rg
+BT /F2 8.5 Tf 53 418.5 Td (Feature /) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 53 406.5 Td (Dimension) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 152.8 418.5 Td (Manual / Phone) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 252.6 418.5 Td (Generic Forms) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 352.4 418.5 Td (Enterprise Vet) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 352.4 406.5 Td (ERP) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 452.2 418.5 Td (VetCare-Pro) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 452.2 406.5 Td (\(Proposed\)) Tj ET
+0.965 0.975 0.985 rg
+48 366.5 499 32 re f
+0.82 0.86 0.90 RG 0.5 w
+48 366.5 499 32 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 386.5 Td (Cost of Ownership) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 386.5 Td (High labor cost) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 252.6 386.5 Td (Low) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 352.4 386.5 Td (High monthly fees) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 386.5 Td (Low / Open-source) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 374.5 Td (stack) Tj ET
+0.82 0.86 0.90 RG 0.5 w
+48 334.5 499 32 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 354.5 Td (24/7 Self-Service) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 342.5 Td (Booking) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 354.5 Td (No) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 252.6 354.5 Td (Yes) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 352.4 354.5 Td (Yes) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 354.5 Td (Yes) Tj ET
+0.965 0.975 0.985 rg
+48 302.5 499 32 re f
+0.82 0.86 0.90 RG 0.5 w
+48 302.5 499 32 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 322.5 Td (Pet Profile) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 310.5 Td (Association) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 322.5 Td (Paper folders) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 252.6 322.5 Td (No) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 352.4 322.5 Td (Yes) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 322.5 Td (Yes \(Pet ObjectId) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 310.5 Td (ref\)) Tj ET
+0.82 0.86 0.90 RG 0.5 w
+48 270.5 499 32 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 290.5 Td (Email OTP) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 278.5 Td (Verification) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 290.5 Td (No) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 252.6 290.5 Td (No) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 352.4 290.5 Td (Optional) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 290.5 Td (Built-in) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 278.5 Td (\(nodemailer\)) Tj ET
+0.965 0.975 0.985 rg
+48 238.5 499 32 re f
+0.82 0.86 0.90 RG 0.5 w
+48 238.5 499 32 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 258.5 Td (Online Payment) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 246.5 Td (Gateway) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 258.5 Td (Cash / Manual UPI) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 252.6 258.5 Td (Usually No) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 352.4 258.5 Td (Paid add-on) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 258.5 Td (Built-in Razorpay) Tj ET
+0.82 0.86 0.90 RG 0.5 w
+48 194.5 499 44 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 226.5 Td (Server-Side) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 214.5 Td (Payment) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 202.5 Td (Verification) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 226.5 Td (Manual) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 252.6 226.5 Td (No) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 352.4 226.5 Td (Yes) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 226.5 Td (HMAC-SHA256 +) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 214.5 Td (timingSafeEqual) Tj ET
+0.965 0.975 0.985 rg
+48 162.5 499 32 re f
+0.82 0.86 0.90 RG 0.5 w
+48 162.5 499 32 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 182.5 Td (Dedicated Admin) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 170.5 Td (Dashboard) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 182.5 Td (None) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 252.6 182.5 Td (Spreadsheet) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 352.4 182.5 Td (Complex UI) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 182.5 Td (Clean KPI + 4) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 170.5 Td (subpages) Tj ET
+0.82 0.86 0.90 RG 0.5 w
+48 130.5 499 32 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 150.5 Td (Cloud Portability) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 150.5 Td (N/A) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 252.6 150.5 Td (SaaS locked) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 352.4 150.5 Td (Vendor locked) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 150.5 Td (Vercel / Render /) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 138.5 Td (Local) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 110.5 Td (2.3 Gaps Identified in Existing Systems) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 92.5 Td (From the comparative study, the following gaps were identified:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 74 Td (- Absence of Domain-Specific Linking: Generic tools treat every booking as an isolated) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 7 of 18) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 2546 >>
+stream
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 785 Td (text entry rather than linking it to a registered User and Pet document.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 768.5 Td (- Insecure Payment Handling: Many lightweight web applications either omit online) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 754 Td (payments entirely or trust client-side "payment success" redirects without verifying) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 739.5 Td (cryptographic signatures on the server.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 723 Td (- Poor Admin Usability: Lightweight student or clinic templates frequently dump all) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 708.5 Td (records onto a single unstyled page or leave hardcoded credentials in source code.) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 686 Td (2.4 What is Original in Our Approach) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 668 Td (VetCare-Pro bridges the gap between overly simplistic forms and expensive enterprise ERPs by) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 653.5 Td (combining:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 635 Td (1. Cryptographically Verified Appointment Persistence: The server controls the) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 620.5 Td (consultation fee \(APPOINTMENT_FEE_INR = 500\), creates the Razorpay order, and only) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 606 Td (writes the Appointment to MongoDB with paymentStatus: "paid" after verifying) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 591.5 Td (razorpay_signature with crypto.timingSafeEqual.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 575 Td (2. Unified Single-Origin Server: A single Express.js server \(backend/server.js\) serves) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 560.5 Td (both the static frontend pages and /api/* endpoints, avoiding cross-origin token/cookie) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 546 Td (friction and supporting both local execution and serverless deployment \(api/index.js\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 529.5 Td (3. Clean Role Separation & Modern UX: Separate User and Admin schemas \(with zero) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 515 Td (hardcoded admin credentials\), a dedicated profile.html editor with Base64 photo upload,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 500.5 Td (an animated VetCare Pro -> PetCare Pro brand logo, and a modular teal-and-white Admin) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 486 Td (Panel.) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 8 of 18) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 4685 >>
+stream
+0.945 0.961 0.976 rg
+48 773 499 22 re f
+0.306 0.804 0.769 rg
+48 773 4 22 re f
+0.102 0.325 0.361 rg
+BT /F2 13.5 Tf 58 779 Td (6. Chapter 3: System Analysis & Design) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 747 Td (3.1 Requirements) Tj ET
+0.18 0.24 0.32 rg
+BT /F2 10.5 Tf 48 723 Td (3.1.1 Functional Requirements) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 707 Td (1. User Registration & Verification: Users must be able to register with name, email,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 692.5 Td (and password, receive a 6-digit OTP via email, and verify their account before logging) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 678 Td (in.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 661.5 Td (2. Login & Password Recovery: Verified users can log in to receive a JWT token; users) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 647 Td (who forget their password can request an OTP and reset their password securely.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 630.5 Td (3. Profile & Photo Management: Authenticated users can view and update their name,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 616 Td (email, phone number, address, and bio, as well as upload or remove their profile photo.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 599.5 Td (4. Pet Management: Authenticated users can add pets \(name, type, breed, age\), view their) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 585 Td (registered pets, and delete pets.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 568.5 Td (5. Appointment Booking & Payment: Authenticated users can select a pet, choose a date,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 554 Td (enter a reason, pay the Rs.500 consultation fee via Razorpay Checkout, and view their) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 539.5 Td (confirmed Paid appointments.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 523 Td (6. Public Inquiries & Emergency Contact: Visitors/users can submit "Get In Touch") Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 508.5 Td (messages \(name, email, service, message\) and trigger a direct phone call via) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 494 Td (tel:8275907823.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 477.5 Td (7. Admin Management: Admins can log in via admin-login.html, view KPI counts on) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 463 Td (admin-dashboard.html, search records, and delete users, pets, appointments, or) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 448.5 Td (inquiries.) Tj ET
+0.18 0.24 0.32 rg
+BT /F2 10.5 Tf 48 426 Td (3.1.2 Non-Functional Requirements) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 410 Td (- Security: Passwords hashed with bcryptjs \(salt rounds: 10\); protected routes guarded) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 395.5 Td (by authMiddleware.js \(JWT Bearer token\); payment signatures verified using) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 381 Td (crypto.timingSafeEqual; secrets isolated in .env and excluded via .gitignore.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 364.5 Td (- Reliability: MongoDB Atlas connection caching \(cachedPromise in db.js\) ensures stable) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 350 Td (reuse across requests and serverless invocations.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 333.5 Td (- Performance & Maintainability: Lightweight vanilla HTML/CSS/JS frontend with zero) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 319 Td (heavy runtime bundles; modular MVC-style backend \(models/, controllers/, routes/,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 304.5 Td (middleware/\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 288 Td (- Usability: Consistent Deep Teal \(#1A535C\) and Turquoise \(#4ECDC4\) theme, inline status) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 273.5 Td (banners, and responsive layouts across mobile and desktop.) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 251 Td (3.2 System Architecture) Tj ET
+0.945 0.961 0.976 rg
+48 211 499 22 re f
+0.102 0.325 0.361 rg
+BT /F2 9.5 Tf 56 218 Td ([Architecture / Sequence Diagram - Refer to project-report.md]) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 193 Td (3.3 Workflow / Data Flow Diagrams) Tj ET
+0.18 0.24 0.32 rg
+BT /F2 10.5 Tf 48 169 Td (3.3.1 User Registration & OTP Verification DFD) Tj ET
+0.945 0.961 0.976 rg
+48 137 499 22 re f
+0.102 0.325 0.361 rg
+BT /F2 9.5 Tf 56 144 Td ([Architecture / Sequence Diagram - Refer to project-report.md]) Tj ET
+0.18 0.24 0.32 rg
+BT /F2 10.5 Tf 48 119 Td (3.3.2 Appointment Booking & Razorpay Verification DFD) Tj ET
+0.945 0.961 0.976 rg
+48 87 499 22 re f
+0.102 0.325 0.361 rg
+BT /F2 9.5 Tf 56 94 Td ([Architecture / Sequence Diagram - Refer to project-report.md]) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 9 of 18) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Length 1819 >>
+stream
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 785 Td (3.4 Technology Stack with Justification) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 767 Td (- Node.js & Express \(^5.2.1\): Provides an asynchronous, event-driven runtime and clean) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 752.5 Td (middleware/routing architecture ideal for I/O-heavy REST APIs and serving static) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 738 Td (frontend assets from a single origin.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 721.5 Td (- MongoDB Atlas & Mongoose \(^9.3.0\): Document-oriented storage naturally models) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 707 Td (nested/referenced relationships \(Pet.owner -> User, Appointment.pet -> Pet, Profile.user) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 692.5 Td (-> User\) with schema validation.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 676 Td (- Razorpay \(razorpay\) + Node crypto: Supports UPI, cards, netbanking, and wallets in INR) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 661.5 Td (while allowing strict server-side HMAC-SHA256 verification.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 645 Td (- bcryptjs \(^3.0.3\) & jsonwebtoken \(^9.0.3\): Industry-standard salted hashing and) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 630.5 Td (stateless JWT authorization.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 614 Td (- nodemailer \(^10.6.3\): Enables transactional OTP emails without external paid SaaS) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 599.5 Td (lock-in.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 583 Td (- HTML5, CSS3, Vanilla JS: Delivers fast page loads, custom CSS animations, and zero) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 568.5 Td (frontend bundler fragility.) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 10 of 18) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
+endobj
+25 0 obj
+<< /Length 7154 >>
+stream
+0.945 0.961 0.976 rg
+48 773 499 22 re f
+0.306 0.804 0.769 rg
+48 773 4 22 re f
+0.102 0.325 0.361 rg
+BT /F2 13.5 Tf 58 779 Td (7. Chapter 4: Project Plan) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 747 Td (4.1 Milestones and Timeline \(Planned vs. Actual\)) Tj ET
+0.102 0.325 0.361 rg
+48 697 499 32 re f
+0.82 0.86 0.90 RG 0.5 w
+48 697 499 32 re S
+1 1 1 rg
+BT /F2 8.5 Tf 53 717 Td (Phase) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 152.8 717 Td (Milestone) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 152.8 705 Td (Description) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 252.6 717 Td (Planned Timeline) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 352.4 717 Td (Actual Status) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 452.2 717 Td (Key Deliverables) Tj ET
+0.965 0.975 0.985 rg
+48 629 499 68 re f
+0.82 0.86 0.90 RG 0.5 w
+48 629 499 68 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 685 Td (Phase 1) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 685 Td (Requirement) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 673 Td (gathering, system) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 661 Td (design & repo) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 649 Td (setup) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 252.6 685 Td (Weeks 1-2) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 352.4 685 Td (Completed) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 685 Td (Project) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 673 Td (structure,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 661 Td (Express server,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 649 Td (MongoDB Atlas) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 637 Td (setup) Tj ET
+0.82 0.86 0.90 RG 0.5 w
+48 573 499 56 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 617 Td (Phase 2) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 617 Td (Authentication,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 605 Td (OTP verification) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 593 Td (& password reset) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 252.6 617 Td (Weeks 3-4) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 352.4 617 Td (Completed) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 617 Td (User/Admin) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 605 Td (models,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 593 Td (authController.js,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 581 Td (authMiddleware.js) Tj ET
+0.965 0.975 0.985 rg
+48 517 499 56 re f
+0.82 0.86 0.90 RG 0.5 w
+48 517 499 56 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 561 Td (Phase 3) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 561 Td (Pet & Appointment) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 549 Td (modules + Landing) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 537 Td (page) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 252.6 561 Td (Weeks 5-6) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 352.4 561 Td (Completed) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 561 Td (Pet/Appointment) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 549 Td (CRUD, index.html,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 537 Td (pets.html,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 525 Td (appointments.html) Tj ET
+0.82 0.86 0.90 RG 0.5 w
+48 461 499 56 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 505 Td (Phase 4) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 505 Td (Admin Panel) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 493 Td (redesign & User) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 481 Td (Profile page) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 252.6 505 Td (Weeks 7-8) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 352.4 505 Td (Completed) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 505 Td (admin-dashboard.css,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 493 Td (5 admin pages,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 481 Td (profile.html,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 469 Td (Profile.js) Tj ET
+0.965 0.975 0.985 rg
+48 405 499 56 re f
+0.82 0.86 0.90 RG 0.5 w
+48 405 499 56 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 449 Td (Phase 5) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 449 Td (Razorpay payment) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 437 Td (gateway) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 425 Td (integration) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 252.6 449 Td (Weeks 9-10) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 352.4 449 Td (Completed) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 449 Td (/create-order,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 437 Td (/verify-payment,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 425 Td (Checkout UI &) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 413 Td (Paid badges) Tj ET
+0.82 0.86 0.90 RG 0.5 w
+48 337 499 68 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 393 Td (Phase 6) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 393 Td (Security audit,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 381 Td (cloud config &) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 152.8 369 Td (final report) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 252.6 393 Td (Weeks 11-12) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 352.4 393 Td (Completed) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 393 Td (npm audit fix \(0) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 381 Td (prod vulns\),) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 369 Td (vercel.json,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 357 Td (.gitignore,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 452.2 345 Td (Report) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 317 Td (4.2 Team Roles and Individual Responsibilities) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 299 Td (- [Member 1 Name - Backend, Database & Payments Lead]: Designed MongoDB schemas \(User,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 284.5 Td (Admin, Pet, Appointment, Profile, GetInTouch\), implemented Express REST APIs, JWT) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 270 Td (authentication \(authMiddleware.js\), Nodemailer OTP verification/reset flows, Razorpay) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 255.5 Td (order creation and HMAC-SHA256 payment verification, MongoDB connection caching, and) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 241 Td (dependency security \(npm audit fix\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 224.5 Td (- [Member 2 Name - Frontend, UI/UX & Deployment Lead]: Built responsive HTML/CSS/JS) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 210 Td (pages \(index.html, profile.html, appointments.html, pets.html, login.html\), designed the) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 195.5 Td (animated VetCare Pro -> PetCare Pro logo, redesigned the Admin Panel) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 181 Td (\(admin-dashboard.css and all 5 admin pages\), configured Vercel/Render deployment) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 166.5 Td (\(vercel.json, api/index.js\), and conducted end-to-end UI testing and documentation.) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 144 Td (4.3 Risks and Mitigation Strategies) Tj ET
+0.102 0.325 0.361 rg
+48 94 499 32 re f
+0.82 0.86 0.90 RG 0.5 w
+48 94 499 32 re S
+1 1 1 rg
+BT /F2 8.5 Tf 53 114 Td (Risk) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 177.75 114 Td (Impact) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 302.5 114 Td (Likelihood) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 427.25 114 Td (Mitigation Strategy) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 427.25 102 Td (Implemented) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 11 of 18) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 25 0 R >>
+endobj
+27 0 obj
+<< /Length 3152 >>
+stream
+0.965 0.975 0.985 rg
+48 711 499 80 re f
+0.82 0.86 0.90 RG 0.5 w
+48 711 499 80 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 779 Td (Local DNS Refusing) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 767 Td (MongoDB SRV) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 177.75 779 Td (Backend cannot connect) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 177.75 767 Td (to Atlas locally) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 779 Td (High) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 779 Td (Added) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 767 Td (dns.setServers\(["8.8.8.8",) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 755 Td ("1.1.1.1"]\) in) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 743 Td (backend/config/db.js) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 731 Td (for non-Vercel) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 719 Td (environments) Tj ET
+0.82 0.86 0.90 RG 0.5 w
+48 643 499 68 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 699 Td (Payment Amount /) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 687 Td (Callback Tampering) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 177.75 699 Td (Users booking) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 177.75 687 Td (appointments without) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 177.75 675 Td (paying) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 699 Td (Medium) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 699 Td (Fixed fee \(500 INR\) on) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 687 Td (server; enforced) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 675 Td (HMAC-SHA256) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 663 Td (timingSafeEqual) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 651 Td (verification) Tj ET
+0.965 0.975 0.985 rg
+48 587 499 56 re f
+0.82 0.86 0.90 RG 0.5 w
+48 587 499 56 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 631 Td (Accidental Secret /) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 619 Td (node_modules Commit) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 177.75 631 Td (Exposed credentials &) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 177.75 619 Td (bloated Git repo) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 631 Td (High) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 631 Td (Untracked .env and) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 619 Td (node_modules/, added) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 607 Td (root .gitignore and) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 595 Td (.vercelignore) Tj ET
+0.82 0.86 0.90 RG 0.5 w
+48 531 499 56 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 575 Td (Dependency) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 563 Td (Vulnerabilities) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 177.75 575 Td (Security advisories in) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 177.75 563 Td (npm packages) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 575 Td (Medium) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 575 Td (Ran npm audit fix at) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 563 Td (root, reducing) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 551 Td (production) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 427.25 539 Td (vulnerabilities to 0) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 12 of 18) Tj ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 27 0 R >>
+endobj
+29 0 obj
+<< /Length 5238 >>
+stream
+0.945 0.961 0.976 rg
+48 773 499 22 re f
+0.306 0.804 0.769 rg
+48 773 4 22 re f
+0.102 0.325 0.361 rg
+BT /F2 13.5 Tf 58 779 Td (8. Chapter 5: Implementation) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 747 Td (5.1 Modules Built) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 723 Td (1. Server & Database Core \(backend/server.js, backend/config/db.js, api/index.js\):) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 706.5 Td (- Configures Express middleware \(cors, express.json\({ limit: '10mb' }\),) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 692 Td (express.urlencoded\), serves static files from frontend/, mounts all 5 API routers, and) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 677.5 Td (exports app for Vercel serverless execution while guarding app.listen\(\) for local runs.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 661 Td (- db.js caches the Mongoose connection promise \(cachedPromise\) and configures) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 646.5 Td (Google/Cloudflare DNS locally so mongodb+srv:// resolves reliably.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 630 Td (2. Authentication & User Management \(backend/controllers/authController.js,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 615.5 Td (backend/routes/authRoutes.js, backend/middleware/authMiddleware.js\):) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 599 Td (- Handles user registration with 6-digit OTP email verification, login, forgot/reset) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 584.5 Td (password via OTP, database-backed admin login/registration \(no hardcoded credentials\),) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 570 Td (and admin user listing/deletion.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 553.5 Td (3. User Profile Module \(backend/models/Profile.js, backend/routes/profileRoutes.js,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 539 Td (frontend/profile.html\):) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 522.5 Td (- Supports GET /api/profile \(auto-creating a profile if absent\), PUT /api/profile/update) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 508 Td (\(updating name, email, phone, address, bio\), and PUT /api/profile/photo \(saving or) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 493.5 Td (removing Base64 profile photos\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 477 Td (4. Pet Management Module \(backend/models/Pet.js, backend/controllers/petController.js,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 462.5 Td (backend/routes/petRoutes.js, frontend/pets.html\):) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 446 Td (- Provides full CRUD for user-owned pets and admin-level GET /api/pets/all.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 429.5 Td (5. Appointment & Razorpay Payment Module \(backend/models/Appointment.js,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 415 Td (backend/controllers/appointmentController.js, backend/routes/appointmentRoutes.js,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 400.5 Td (frontend/appointments.html\):) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 384 Td (- Implements POST /api/appointments/create-order and POST) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 369.5 Td (/api/appointments/verify-payment with Razorpay Checkout SDK \(checkout.js\) and Paid) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 355 Td (Rs.500 status badges.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 338.5 Td (6. Admin Panel & Landing Page \(frontend/index.html, frontend/admin-*.html,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 324 Td (frontend/css/admin-dashboard.css\):) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 307.5 Td (- Landing page with animated V->P logo, services, emergency call \(tel:8275907823\),) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 293 Td (contact form, and direct profile pill.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 276.5 Td (- Clean teal-and-white Admin Panel with 4 KPI cards, 4 recent-activity cards, live) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 262 Td (search, and dedicated management subpages.) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 239.5 Td (5.2 Key Code & Algorithms) Tj ET
+0.18 0.24 0.32 rg
+BT /F2 10.5 Tf 48 215.5 Td (Algorithm 1: Razorpay Payment Verification \(appointmentController.js\)) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 199.5 Td (1. Receive { pet, date, reason, razorpay_order_id, razorpay_payment_id,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 185 Td (razorpay_signature } from the authenticated client.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 168.5 Td (2. Validate all required fields and load RAZORPAY_KEY_SECRET from environment variables.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 152 Td (3. Compute expectedSignature = HMAC_SHA256\(keySecret, razorpay_order_id + "|" +) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 137.5 Td (razorpay_payment_id\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 121 Td (4. Compare razorpay_signature and expectedSignature using crypto.timingSafeEqual to) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 106.5 Td (prevent timing side-channel attacks.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 90 Td (5. If valid, create the Appointment document in MongoDB with paymentStatus: "paid",) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 75.5 Td (amount: 500, currency: "INR", and the Razorpay IDs.) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 13 of 18) Tj ET
+endstream
+endobj
+30 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 29 0 R >>
+endobj
+31 0 obj
+<< /Length 3739 >>
+stream
+0.18 0.24 0.32 rg
+BT /F2 10.5 Tf 48 785 Td (Algorithm 2: Serverless-Safe Connection Caching \(backend/config/db.js\)) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 769 Td (1. Check mongoose.connection.readyState === 1; if already connected, return immediately.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 752.5 Td (2. Otherwise, reuse or create a single cachedPromise =) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 738 Td (mongoose.connect\(process.env.MONGO_URI\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 721.5 Td (3. On failure, reset cachedPromise = null so subsequent requests can retry cleanly.) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 699 Td (5.3 Tools Used) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 681 Td (- IDE & Code Editor: Visual Studio Code / Antigravity) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 664.5 Td (- Runtime & Package Manager: Node.js, npm, Nodemon \(^3.1.14\)) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 648 Td (- Database: MongoDB Atlas) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 631.5 Td (- Payment Gateway: Razorpay \(Test Mode + Checkout SDK\)) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 615 Td (- Email Transport: Nodemailer \(^10.6.3\)) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 598.5 Td (- Version Control & Deployment: Git, GitHub, Vercel / Render) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 576 Td (5.4 Screenshots) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 558 Td ([Attach high-resolution screenshots of the running application below:]) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 539.5 Td (- Figure 5.1: Home Page \(index.html\) showing animated VetCare Pro / PetCare Pro logo,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 525 Td (hero section, and Call Now \(8275907823\) banner.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 508.5 Td (- Figure 5.2: User Login & OTP Verification \(login.html\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 492 Td (- Figure 5.3: User Profile Page \(profile.html\) showing avatar upload and personal) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 477.5 Td (details form.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 461 Td (- Figure 5.4: My Pets \(pets.html\) and Appointment Booking with Razorpay Checkout Modal) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 446.5 Td (\(appointments.html\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 430 Td (- Figure 5.5: Admin Dashboard \(admin-dashboard.html\) and Management Subpages) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 415.5 Td (\(admin-users.html, admin-appointments.html\).) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 393 Td (5.5 Challenges Faced) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 375 Td (1. MongoDB Atlas querySrv ECONNREFUSED: Local router/ISP DNS servers blocked DNS SRV) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 360.5 Td (queries for mongodb+srv://. Resolved by setting dns.setServers\(["8.8.8.8", "1.1.1.1"]\)) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 346 Td (locally in db.js.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 329.5 Td (2. Admin Panel Card Layout Bug: Global .card { display: flex; align-items: center; }) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 315 Td (caused table headers and bodies to align horizontally. Fixed by scoping horizontal flex) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 300.5 Td (to .cards .card and using flex-direction: column for table cards.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 284 Td (3. Git Merge Conflict with Remote Deletions: Remote commits deleted backend/.env and) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 269.5 Td (node_modules/. Resolved cleanly by backing up .env, merging origin/main, restoring .env) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 255 Td (locally, and adding .gitignore.) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 14 of 18) Tj ET
+endstream
+endobj
+32 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 31 0 R >>
+endobj
+33 0 obj
+<< /Length 10564 >>
+stream
+0.945 0.961 0.976 rg
+48 773 499 22 re f
+0.306 0.804 0.769 rg
+48 773 4 22 re f
+0.102 0.325 0.361 rg
+BT /F2 13.5 Tf 58 779 Td (9. Chapter 6: Testing & Results) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 747 Td (6.1 Test Cases) Tj ET
+0.102 0.325 0.361 rg
+48 697 499 32 re f
+0.82 0.86 0.90 RG 0.5 w
+48 697 499 32 re S
+1 1 1 rg
+BT /F2 8.5 Tf 53 717 Td (Test ID) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 136.16666666666669 717 Td (Module) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 219.33333333333334 717 Td (Test Scenario) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 302.5 717 Td (Input / Action) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 385.6666666666667 717 Td (Expected) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 385.6666666666667 705 Td (Result) Tj ET
+1 1 1 rg
+BT /F2 8.5 Tf 468.83333333333337 717 Td (Status) Tj ET
+0.965 0.975 0.985 rg
+48 629 499 68 re f
+0.82 0.86 0.90 RG 0.5 w
+48 629 499 68 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 685 Td (TC-01) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 136.16666666666669 685 Td (Auth) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 685 Td (User) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 673 Td (Registration &) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 661 Td (OTP) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 685 Td (Submit name,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 673 Td (email,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 661 Td (password;) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 649 Td (enter 6-digit) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 637 Td (OTP) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 685 Td (User created,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 673 Td (OTP emailed,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 661 Td (isVerified:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 649 Td (true) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 468.83333333333337 685 Td (Pass) Tj ET
+0.82 0.86 0.90 RG 0.5 w
+48 561 499 68 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 617 Td (TC-02) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 136.16666666666669 617 Td (Auth) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 617 Td (Password Reset) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 617 Td (Request OTP) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 605 Td (via) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 593 Td (/forgot-password,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 581 Td (submit new) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 569 Td (password) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 617 Td (Password) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 605 Td (updated with) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 593 Td (bcrypt hash) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 468.83333333333337 617 Td (Pass) Tj ET
+0.965 0.975 0.985 rg
+48 505 499 56 re f
+0.82 0.86 0.90 RG 0.5 w
+48 505 499 56 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 549 Td (TC-03) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 136.16666666666669 549 Td (Auth) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 549 Td (Admin Login) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 537 Td (\(DB-only\)) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 549 Td (Enter DB admin) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 537 Td (email &) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 525 Td (password on) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 513 Td (admin-login.html) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 549 Td (JWT issued) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 537 Td (\(isAdmin:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 525 Td (true\), loads) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 513 Td (dashboard) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 468.83333333333337 549 Td (Pass) Tj ET
+0.82 0.86 0.90 RG 0.5 w
+48 437 499 68 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 493 Td (TC-04) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 136.16666666666669 493 Td (Profile) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 493 Td (Edit Details &) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 481 Td (Photo) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 493 Td (Update) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 481 Td (name/phone/bio) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 469 Td (+ upload image) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 457 Td (on) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 445 Td (profile.html) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 493 Td (PUT) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 481 Td (/api/profile/update) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 469 Td (& /photo) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 457 Td (return 200 OK) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 468.83333333333337 493 Td (Pass) Tj ET
+0.965 0.975 0.985 rg
+48 381 499 56 re f
+0.82 0.86 0.90 RG 0.5 w
+48 381 499 56 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 425 Td (TC-05) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 136.16666666666669 425 Td (Pets) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 425 Td (Add & Fetch) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 413 Td (Pets) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 425 Td (Submit pet) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 413 Td (form \(name,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 401 Td (type, breed,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 389 Td (age\)) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 425 Td (Pet saved to) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 413 Td (MongoDB and) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 401 Td (listed in UI) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 468.83333333333337 425 Td (Pass) Tj ET
+0.82 0.86 0.90 RG 0.5 w
+48 313 499 68 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 369 Td (TC-06) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 136.16666666666669 369 Td (Payment) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 369 Td (Razorpay Order) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 357 Td (Creation) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 369 Td (Submit booking) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 357 Td (form on) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 345 Td (appointments.html) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 369 Td (POST) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 357 Td (/create-order) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 345 Td (returns) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 333 Td (orderId) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 321 Td (\(Rs.500\)) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 468.83333333333337 369 Td (Pass) Tj ET
+0.965 0.975 0.985 rg
+48 269 499 44 re f
+0.82 0.86 0.90 RG 0.5 w
+48 269 499 44 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 301 Td (TC-07) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 136.16666666666669 301 Td (Payment) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 301 Td (Valid Payment) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 289 Td (Verification) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 301 Td (Complete) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 289 Td (Razorpay test) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 277 Td (payment) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 301 Td (HMAC verified;) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 289 Td (appointment) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 277 Td (saved as paid) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 468.83333333333337 301 Td (Pass) Tj ET
+0.82 0.86 0.90 RG 0.5 w
+48 213 499 56 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 257 Td (TC-08) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 136.16666666666669 257 Td (Security) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 257 Td (Tampered) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 245 Td (Signature) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 257 Td (Send invalid) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 245 Td (razorpay_signature) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 233 Td (to) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 221 Td (/verify-payment) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 257 Td (HTTP 400) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 245 Td (Invalid) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 233 Td (payment) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 221 Td (signature) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 468.83333333333337 257 Td (Pass) Tj ET
+0.965 0.975 0.985 rg
+48 157 499 56 re f
+0.82 0.86 0.90 RG 0.5 w
+48 157 499 56 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 201 Td (TC-09) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 136.16666666666669 201 Td (Admin) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 201 Td (Live Search &) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 189 Td (Delete) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 201 Td (Filter table) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 189 Td (via search) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 177 Td (bar; click) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 165 Td (Delete) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 201 Td (Rows filter) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 189 Td (live; DELETE) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 177 Td (removes DB) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 165 Td (record) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 468.83333333333337 201 Td (Pass) Tj ET
+0.82 0.86 0.90 RG 0.5 w
+48 125 499 32 re S
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 53 145 Td (TC-10) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 136.16666666666669 145 Td (Landing) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 145 Td (Emergency Call) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 219.33333333333334 133 Td (Link) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 145 Td (Click Call Now) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 302.5 133 Td (on index.html) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 145 Td (Triggers) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 385.6666666666667 133 Td (tel:8275907823) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 8.5 Tf 468.83333333333337 145 Td (Pass) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 105 Td (6.2 Test Results) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 87 Td (- Database Connectivity Test: connectDB\(\) verified against MongoDB Atlas \(MongoDB) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 72.5 Td (Connected \).) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 15 of 18) Tj ET
+endstream
+endobj
+34 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 33 0 R >>
+endobj
+35 0 obj
+<< /Length 3038 >>
+stream
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 785 Td (- Serverless Entrypoint Test: require\('./api/index.js'\) verified \(Loaded OK: function,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 770.5 Td (exit code 0\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 754 Td (- Frontend Start Script Test: Running npm start inside frontend/ launches node) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 739.5 Td (../backend/server.js and serves frontend/index.html on http://localhost:3000.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 723 Td (- Security Audit Test: npm audit --omit=dev at the project root returned found 0) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 708.5 Td (vulnerabilities.) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 686 Td (6.3 Debugging) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 668 Td (- DNS Lookup Diagnostics: Isolated querySrv ECONNREFUSED via Node test scripts and) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 653.5 Td (verified resolution through 8.8.8.8 / 1.1.1.1.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 637 Td (- Token & Profile Resolution: Verified profileRoutes.js resolves req.user.id for both) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 622.5 Td (User and Admin collections cleanly.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 606 Td (- UI Specificity Fixes: Fixed .nav-links a.profile-trigger CSS specificity in style.css) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 591.5 Td (so hovering over the profile pill no longer draws a flat bottom border.) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 569 Td (6.4 Validation) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 551 Td (- Client-Side Validation: HTML5 required attributes on forms, type="email" checks,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 536.5 Td (accept="image/*" on photo uploads, and checkNavAuth\(\) login modals for unauthenticated) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 522 Td (visitors.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 505.5 Td (- Server-Side Validation: Missing-field checks \(400 Bad Request\), JWT verification \(401) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 491 Td (Unauthorized\), OTP expiry checks, and constant-time Razorpay HMAC verification.) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 468.5 Td (6.5 Performance & Security Analysis) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 450.5 Td (- Zero Production Vulnerabilities: npm audit fix resolved all 8 production advisories) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 436 Td (\(body-parser, mongodb/mongoose, path-to-regexp, proxy-addr, qs, shell-quote\).) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 419.5 Td (- Connection Reuse: cachedPromise avoids redundant MongoDB connection handshakes across) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 405 Td (requests.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 388.5 Td (- Payload Control: express.json\({ limit: '10mb' }\) accommodates Base64 profile photos) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 374 Td (while preventing unbounded request payloads.) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 16 of 18) Tj ET
+endstream
+endobj
+36 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 35 0 R >>
+endobj
+37 0 obj
+<< /Length 4048 >>
+stream
+0.945 0.961 0.976 rg
+48 773 499 22 re f
+0.306 0.804 0.769 rg
+48 773 4 22 re f
+0.102 0.325 0.361 rg
+BT /F2 13.5 Tf 58 779 Td (10. Chapter 7: Conclusion & Future Scope) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 747 Td (7.1 Summary of Outcomes Against Objectives) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 729 Td (VetCare-Pro \(PetCare-Pro\) successfully fulfills all project objectives by delivering a) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 48 714.5 Td (complete, secure, and user-friendly veterinary and pet care management system:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 696 Td (- Authentication: Achieved via OTP-verified registration, JWT authorization, bcrypt) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 681.5 Td (hashing, and database-backed admin login.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 665 Td (- Pet & Profile Management: Users can manage pet profiles and customize their personal) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 650.5 Td (information and profile photo on a dedicated profile.html page.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 634 Td (- Verified Online Payments: Integrated Razorpay Checkout with server-side HMAC-SHA256) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 619.5 Td (verification so paid appointments are recorded reliably.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 603 Td (- Admin Oversight: Delivered a clean, responsive Admin Panel for monitoring KPIs and) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 588.5 Td (managing users, pets, appointments, and inquiries.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 572 Td (- Deployment Readiness: Configured for local, Vercel, and Render environments with zero) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 557.5 Td (production vulnerabilities.) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 535 Td (7.2 Limitations) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 517 Td (1. Fixed Consultation Fee: The consultation fee is currently fixed at Rs.500 in) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 502.5 Td (appointmentController.js rather than varying dynamically by service type.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 486 Td (2. Base64 Image Storage: Profile photos are stored as Base64 strings in MongoDB) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 471.5 Td (\(Profile.photo\), which increases document size compared to external object storage.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 455 Td (3. No Automated Reminder Scheduler: The current release does not send scheduled) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 440.5 Td (email/SMS reminders prior to upcoming appointment dates.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 424 Td (4. No Veterinary Prescription Module: Doctors cannot yet upload digital prescriptions or) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 409.5 Td (vaccination certificates directly to an appointment record.) Tj ET
+0.102 0.325 0.361 rg
+BT /F2 11.5 Tf 48 387 Td (7.3 Future Work) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 369 Td (1. Dynamic Service-Based Pricing & PDF Receipts: Introduce variable fees \(consultation,) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 354.5 Td (vaccination, grooming, diagnostics\) and generate downloadable PDF invoices after) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 340 Td (Razorpay payment confirmation.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 323.5 Td (2. Cloud Object Storage: Migrate profile and pet photos to Cloudinary or AWS S3 for) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 309 Td (faster CDN delivery and smaller MongoDB documents.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 292.5 Td (3. Automated Appointment Reminders: Add scheduled cron jobs to email/SMS pet owners 24) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 278 Td (hours before their scheduled visit.) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 261.5 Td (4. Electronic Medical Records \(EMR\): Allow veterinarians to attach prescriptions, lab) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 247 Td (reports, and vaccination due dates to each pet's profile.) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 17 of 18) Tj ET
+endstream
+endobj
+38 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 37 0 R >>
+endobj
+39 0 obj
+<< /Length 2097 >>
+stream
+0.945 0.961 0.976 rg
+48 773 499 22 re f
+0.306 0.804 0.769 rg
+48 773 4 22 re f
+0.102 0.325 0.361 rg
+BT /F2 13.5 Tf 58 779 Td (11. References) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 747 Td (1. Express.js Documentation - Routing, Middleware, and Error Handling:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 732.5 Td (https://expressjs.com/) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 716 Td (2. Mongoose ODM Documentation - Schemas, Models, Population, and Connection Management:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 701.5 Td (https://mongoosejs.com/) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 685 Td (3. Razorpay Documentation - Orders API & Payment Signature Verification \(Node.js\):) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 670.5 Td (https://razorpay.com/docs/payments/server-integration/nodejs/) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 654 Td (4. Node.js Crypto Module - createHmac and timingSafeEqual Documentation:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 639.5 Td (https://nodejs.org/api/crypto.html) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 623 Td (5. Nodemailer Documentation - SMTP Transport & Transactional Emails:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 608.5 Td (https://nodemailer.com/) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 592 Td (6. JSON Web Tokens \(RFC 7519\) - Introduction and Best Practices: https://jwt.io/) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 575.5 Td (7. MongoDB Atlas Documentation - Cloud Database Clusters & Network Access:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 561 Td (https://www.mongodb.com/docs/atlas/) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 544.5 Td (8. Vercel Documentation - Serverless Functions & vercel.json Configuration:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 530 Td (https://vercel.com/docs/functions) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 58 513.5 Td (9. Render Documentation - Deploying Node.js Web Services:) Tj ET
+0.15 0.20 0.28 rg
+BT /F1 10 Tf 68 499 Td (https://render.com/docs/deploy-node-express-app) Tj ET
+0.55 0.60 0.68 rg
+BT /F1 8.5 Tf 48 28 Td (VetCare-Pro \(PetCare-Pro\) Project Report) Tj ET
+BT /F1 8.5 Tf 492 28 Td (Page 18 of 18) Tj ET
+endstream
+endobj
+40 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 39 0 R >>
+endobj
+xref
+0 41
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000234 00000 n 
+0000000304 00000 n 
+0000000379 00000 n 
+0000000732 00000 n 
+0000000868 00000 n 
+0000003932 00000 n 
+0000004068 00000 n 
+0000006983 00000 n 
+0000007120 00000 n 
+0000011541 00000 n 
+0000011679 00000 n 
+0000017003 00000 n 
+0000017141 00000 n 
+0000021153 00000 n 
+0000021291 00000 n 
+0000028757 00000 n 
+0000028895 00000 n 
+0000031494 00000 n 
+0000031632 00000 n 
+0000036370 00000 n 
+0000036508 00000 n 
+0000038380 00000 n 
+0000038518 00000 n 
+0000045725 00000 n 
+0000045863 00000 n 
+0000049068 00000 n 
+0000049206 00000 n 
+0000054497 00000 n 
+0000054635 00000 n 
+0000058427 00000 n 
+0000058565 00000 n 
+0000069183 00000 n 
+0000069321 00000 n 
+0000072412 00000 n 
+0000072550 00000 n 
+0000076651 00000 n 
+0000076789 00000 n 
+0000078939 00000 n 
+trailer
+<< /Size 41 /Root 1 0 R >>
+startxref
+79077
+%%EOF

@@ -326,6 +326,11 @@
             </div>
         </footer>
         <script>
+            window.addEventListener('pageshow', (event) => {
+                if (event.persisted) {
+                    window.location.reload();
+                }
+            });
             
             // Load User Data
             document.addEventListener('DOMContentLoaded', async () => {

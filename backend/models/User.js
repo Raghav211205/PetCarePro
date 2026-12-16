@@ -10,6 +10,9 @@ const userSchema = new mongoose.Schema({
     isVerified: { type: Boolean, default: false },
     verificationOtp: String,
     verificationOtpExpires: Date,
+    lastLogin: { type: Date, default: null },
+    failedLoginAttempts: { type: Number, default: 0 },
+    lockUntil: { type: Date, default: null },
   });
 
 module.exports = mongoose.model("User", userSchema);
