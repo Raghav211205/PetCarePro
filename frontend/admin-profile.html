@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Profile | PetCare-Pro</title>
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .admin-profile-grid {
+            display: grid;
+            grid-template-columns: 360px 1fr;
+            gap: 1.5rem;
+            align-items: start;
+        }
+
+        .panel-card {
+            background: var(--surface);
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-sm);
+            padding: 1.5rem;
+        }
+
+        .panel-card h3 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 1rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .admin-photo-wrap {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            margin-bottom: 1.25rem;
+        }
+
+        .admin-avatar-lg {
+            width: 112px;
+            height: 112px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            overflow: hidden;
+            border: 3px solid #ffffff;
+            box-shadow: var(--shadow-md);
+            margin-bottom: 0.85rem;
+        }
+
+        .admin-avatar-lg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .role-pill {
+            display: inline-block;
+            margin-top: 6px;
+            padding: 3px 12px;
+            border-radius: 999px;
+            background: rgba(78, 205, 196, 0.16);
+            color: var(--primary-color);
+            font-size: 0.76rem;
+            font-weight: 600;
+        }
+
+        .photo-btn-row {
+            display: flex;
+            gap: 8px;
+            margin-top: 0.9rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn-outline-sm,
+        .btn-primary-sm,
+        .btn-danger-sm {
+            padding: 7px 12px;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .btn-outline-sm {
+            background: #f1f5f9;
+            color: var(--text-main);
+        }
+
+        .btn-outline-sm:hover { background: #e2e8f0; }
+
+        .btn-primary-sm {
+            background: var(--primary-color);
+            color: #ffffff;
+        }
+
+        .btn-primary-sm:hover:not(:disabled) { background: var(--primary-dark); }
+        .btn-primary-sm:disabled { opacity: 0.55; cursor: not-allowed; }
+
+        .btn-danger-sm {
+            background: var(--danger-soft);
+            color: var(--danger);
+        }
+
+        .btn-danger-sm:hover {
+            background: var(--danger);
+            color: #ffffff;
+        }
+
+        .form-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+        }
+
+        .field-group label {
+            display: block;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-bottom: 4px;
+        }
+
+        .field-group input {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            font-size: 0.9rem;
+            color: var(--text-main);
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .field-group input:focus {
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 3px rgba(78, 205, 196, 0.18);
+        }
+
+        .status-msg {
+            display: none;
+            padding: 10px 14px;
+            border-radius: 10px;
+            font-size: 0.86rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .status-msg.success {
+            display: block;
+            background: #dcfce7;
+            color: #166534;
+            border: 1px solid #bbf7d0;
+        }
+
+        .status-msg.error {
+            display: block;
+            background: #fee2e2;
+            color: #991b1b;
+            border: 1px solid #fecaca;
+        }
+
+        .tasks-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 1rem;
+        }
+
+        .task-item {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 1.15rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+            transition: var(--transition);
+        }
+
+        .task-item:hover {
+            border-color: var(--secondary-color);
+            background: #ffffff;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .task-head {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .task-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: rgba(78, 205, 196, 0.18);
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .task-head h4 {
+            font-size: 0.96rem;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        .task-item p {
+            font-size: 0.84rem;
+            color: var(--text-muted);
+            line-height: 1.45;
+            flex: 1;
+        }
+
+        .task-link {
+            align-self: flex-start;
+            margin-top: 4px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .task-link:hover {
+            color: #0f766e;
+        }
+
+        @media (max-width: 1024px) {
+            .admin-profile-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <input type="checkbox" id="sidebar-toggle">
+    <div class="sidebar">
+        <div class="logo">
+            <h2>PetCare-Pro Admin</h2>
+        </div>
+        <ul class="nav">
+            <li><a href="admin-dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+            <li><a href="admin-users.html"><i class="fas fa-users"></i> Users</a></li>
+            <li><a href="admin-pets.html"><i class="fas fa-paw"></i> Pets</a></li>
+            <li><a href="admin-appointments.html"><i class="fas fa-calendar-check"></i> Appointments</a></li>
+            <li><a href="admin-messages.html"><i class="fas fa-envelope"></i> Get In Touch</a></li>
+            <li class="active"><a href="admin-profile.html"><i class="fas fa-user-shield"></i> Admin Profile</a></li>
+            <li><a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <div class="menu-toggle">
+                <label for="sidebar-toggle">
+                    <span class="fas fa-bars"></span>
+                </label>
+            </div>
+            <div class="user-wrapper">
+                <div class="admin-avatar" id="headerAdminAvatar"><i class="fas fa-user-shield"></i></div>
+                <div>
+                    <h4 id="admin-name">Admin</h4>
+                    <small>Super Admin</small>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <h2 class="title">Admin Profile &amp; Permissions</h2>
+            <div id="statusMsg" class="status-msg"></div>
+
+            <div class="admin-profile-grid">
+                <!-- Left: Admin Account Details & Photo -->
+                <div class="panel-card">
+                    <h3>Account Details</h3>
+                    <div class="admin-photo-wrap">
+                        <div class="admin-avatar-lg" id="adminAvatarPreview">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <strong id="summaryName" style="font-size: 1.05rem;">Admin</strong>
+                        <small id="summaryEmail" style="color: var(--text-muted);"></small>
+                        <span class="role-pill">Administrator</span>
+
+                        <div class="photo-btn-row">
+                            <label class="btn-outline-sm">
+                                <i class="fas fa-camera"></i> Choose Photo
+                                <input type="file" id="adminPhotoInput" accept="image/*" style="display: none;">
+                            </label>
+                            <button type="button" id="savePhotoBtn" class="btn-primary-sm" disabled>
+                                <i class="fas fa-save"></i> Save Photo
+                            </button>
+                            <button type="button" id="removePhotoBtn" class="btn-danger-sm" style="display: none;">
+                                <i class="fas fa-trash"></i> Remove
+                            </button>
+                        </div>
+                    </div>
+
+                    <form id="adminProfileForm" class="form-stack">
+                        <div class="field-group">
+                            <label for="adminNameInput">Admin Name</label>
+                            <input type="text" id="adminNameInput" required>
+                        </div>
+                        <div class="field-group">
+                            <label for="adminEmailInput">Admin Email</label>
+                            <input type="email" id="adminEmailInput" required>
+                        </div>
+                        <button type="submit" class="btn-primary-sm" style="justify-content: center; padding: 10px;">
+                            <i class="fas fa-floppy-disk"></i> Update Profile
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Right: Tasks Admin Can Perform -->
+                <div class="panel-card">
+                    <h3>Tasks Admin Can Perform</h3>
+                    <div class="tasks-grid">
+                        <div class="task-item">
+                            <div class="task-head">
+                                <div class="task-icon"><i class="fas fa-chart-line"></i></div>
+                                <h4>Monitor Dashboard KPIs</h4>
+                            </div>
+                            <p>View live totals of registered users, pets, appointments, and contact messages, plus recent activity and real-time login tracking.</p>
+                            <a href="admin-dashboard.html" class="task-link">Open Dashboard <i class="fas fa-arrow-right"></i></a>
+                        </div>
+
+                        <div class="task-item">
+                            <div class="task-head">
+                                <div class="task-icon"><i class="fas fa-users"></i></div>
+                                <h4>Manage Registered Users</h4>
+                            </div>
+                            <p>Inspect all registered pet owner accounts, search by name or email, and delete inactive or unauthorized user accounts.</p>
+                            <a href="admin-users.html" class="task-link">Manage Users <i class="fas fa-arrow-right"></i></a>
+                        </div>
+
+                        <div class="task-item">
+                            <div class="task-head">
+                                <div class="task-icon"><i class="fas fa-paw"></i></div>
+                                <h4>Manage Pet Records</h4>
+                            </div>
+                            <p>View every pet registered across all owners (name, species/type, breed, age, owner) and remove outdated pet entries.</p>
+                            <a href="admin-pets.html" class="task-link">Manage Pets <i class="fas fa-arrow-right"></i></a>
+                        </div>
+
+                        <div class="task-item">
+                            <div class="task-head">
+                                <div class="task-icon"><i class="fas fa-calendar-check"></i></div>
+                                <h4>Manage Appointments</h4>
+                            </div>
+                            <p>Review all scheduled veterinary appointments with pet, date, reason, and owner details, and cancel or remove bookings.</p>
+                            <a href="admin-appointments.html" class="task-link">Manage Appointments <i class="fas fa-arrow-right"></i></a>
+                        </div>
+
+                        <div class="task-item">
+                            <div class="task-head">
+                                <div class="task-icon"><i class="fas fa-envelope"></i></div>
+                                <h4>Handle Contact Inquiries</h4>
+                            </div>
+                            <p>Read customer messages submitted via the Get In Touch form on the home page and delete resolved inquiries.</p>
+                            <a href="admin-messages.html" class="task-link">View Messages <i class="fas fa-arrow-right"></i></a>
+                        </div>
+
+                        <div class="task-item">
+                            <div class="task-head">
+                                <div class="task-icon"><i class="fas fa-user-plus"></i></div>
+                                <h4>Register New Admin</h4>
+                            </div>
+                            <p>Create additional administrator accounts in the database for clinic staff members who need admin panel access.</p>
+                            <a href="admin-register.html" class="task-link">Register Admin <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const token = sessionStorage.getItem('token');
+            if (!token) {
+                window.location.replace('admin-login.html');
+                return;
+            }
+            window.addEventListener('pageshow', () => {
+                if (!sessionStorage.getItem('token')) {
+                    window.location.replace('admin-login.html');
+                }
+            });
+
+            document.getElementById('logout-btn').addEventListener('click', (e) => {
+                e.preventDefault();
+                sessionStorage.removeItem('token');
+                sessionStorage.removeItem('adminName');
+                sessionStorage.removeItem('adminEmail');
+                window.location.replace('admin-login.html');
+            });
+
+            const statusMsg = document.getElementById('statusMsg');
+            const adminNameEl = document.getElementById('admin-name');
+            const summaryName = document.getElementById('summaryName');
+            const summaryEmail = document.getElementById('summaryEmail');
+            const nameInput = document.getElementById('adminNameInput');
+            const emailInput = document.getElementById('adminEmailInput');
+            const avatarPreview = document.getElementById('adminAvatarPreview');
+            const headerAvatar = document.getElementById('headerAdminAvatar');
+            const photoInput = document.getElementById('adminPhotoInput');
+            const savePhotoBtn = document.getElementById('savePhotoBtn');
+            const removePhotoBtn = document.getElementById('removePhotoBtn');
+
+            let selectedPhoto = null;
+
+            function showStatus(text, type) {
+                statusMsg.textContent = text;
+                statusMsg.className = `status-msg ${type}`;
+            }
+
+            function renderAvatar(photo) {
+                if (photo) {
+                    avatarPreview.innerHTML = `<img src="${photo}" alt="Admin">`;
+                    headerAvatar.innerHTML = `<img src="${photo}" alt="Admin" style="width:100%;height:100%;border-radius:50%;object-fit:cover;">`;
+                    removePhotoBtn.style.display = 'inline-flex';
+                } else {
+                    avatarPreview.innerHTML = '<i class="fas fa-user-shield"></i>';
+                    headerAvatar.innerHTML = '<i class="fas fa-user-shield"></i>';
+                    removePhotoBtn.style.display = 'none';
+                }
+            }
+
+            try {
+                const res = await fetch('/api/profile', {
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+                if (res.status === 401) {
+                    sessionStorage.clear();
+                    window.location.replace('admin-login.html');
+                    return;
+                }
+                if (res.ok) {
+                    const data = await res.json();
+                    if (data.user) {
+                        const name = data.user.name || 'Admin';
+                        const email = data.user.email || '';
+                        adminNameEl.textContent = name;
+                        summaryName.textContent = name;
+                        summaryEmail.textContent = email;
+                        nameInput.value = name;
+                        emailInput.value = email;
+                    }
+                    if (data.profile && data.profile.photo) {
+                        renderAvatar(data.profile.photo);
+                    }
+                }
+            } catch (err) {
+                console.error('Error loading admin profile:', err);
+            }
+
+            photoInput.addEventListener('change', (e) => {
+                const file = e.target.files[0];
+                if (!file) return;
+                const reader = new FileReader();
+                reader.onload = (ev) => {
+                    selectedPhoto = ev.target.result;
+                    renderAvatar(selectedPhoto);
+                    savePhotoBtn.disabled = false;
+                };
+                reader.readAsDataURL(file);
+            });
+
+            savePhotoBtn.addEventListener('click', async () => {
+                if (!selectedPhoto) return;
+                savePhotoBtn.disabled = true;
+                try {
+                    const res = await fetch('/api/profile/photo', {
+                        method: 'PUT',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Authorization': `Bearer ${token}`
+                        },
+                        body: JSON.stringify({ photo: selectedPhoto })
+                    });
+                    if (!res.ok) throw new Error('Failed');
+                    selectedPhoto = null;
+                    showStatus('Admin profile photo updated.', 'success');
+                } catch {
+                    savePhotoBtn.disabled = false;
+                    showStatus('Could not update profile photo.', 'error');
+                }
+            });
+
+            removePhotoBtn.addEventListener('click', async () => {
+                try {
+                    const res = await fetch('/api/profile/photo', {
+                        method: 'PUT',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Authorization': `Bearer ${token}`
+                        },
+                        body: JSON.stringify({ photo: '' })
+                    });
+                    if (!res.ok) throw new Error('Failed');
+                    selectedPhoto = null;
+                    photoInput.value = '';
+                    savePhotoBtn.disabled = true;
+                    renderAvatar('');
+                    showStatus('Admin profile photo removed.', 'success');
+                } catch {
+                    showStatus('Could not remove profile photo.', 'error');
+                }
+            });
+
+            document.getElementById('adminProfileForm').addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const name = nameInput.value.trim();
+                const email = emailInput.value.trim();
+                if (!name || !email) return;
+
+                try {
+                    const res = await fetch('/api/profile/update', {
+                        method: 'PUT',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Authorization': `Bearer ${token}`
+                        },
+                        body: JSON.stringify({ name, email })
+                    });
+                    if (!res.ok) throw new Error('Failed');
+                    adminNameEl.textContent = name;
+                    summaryName.textContent = name;
+                    summaryEmail.textContent = email;
+                    sessionStorage.setItem('adminName', name);
+                    sessionStorage.setItem('adminEmail', email);
+                    showStatus('Admin details updated successfully.', 'success');
+                } catch {
+                    showStatus('Failed to update admin details.', 'error');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

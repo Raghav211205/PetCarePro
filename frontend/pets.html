@@ -152,7 +152,36 @@
                         <p>Type: ${pet.type}</p>
                         <p>Breed: ${pet.breed}</p>
                         <p>Age: ${pet.age}</p>
+                        <button type="button" class="remove-pet-btn" data-id="${pet._id}">
+                            <i class="fa-solid fa-trash"></i> Remove
+                        </button>
                     `;
+                    const removeBtn = petCard.querySelector('.remove-pet-btn');
+                    removeBtn.addEventListener('click', async () => {
+                        if (!confirm(`Remove ${pet.name} from your pets?`)) return;
+                        removeBtn.disabled = true;
+                        removeBtn.textContent = 'Removing...';
+                        try {
+                            const delRes = await fetch(`/api/pets/${pet._id}`, {
+                                method: 'DELETE',
+                                headers: {
+                                    'Authorization': `Bearer ${token}`
+                                }
+                            });
+                            if (delRes.ok) {
+                                petCard.remove();
+                            } else {
+                                alert('Failed to remove pet');
+                                removeBtn.disabled = false;
+                                removeBtn.innerHTML = '<i class="fa-solid fa-trash"></i> Remove Pet';
+                            }
+                        } catch (err) {
+                            console.error('Error removing pet:', err);
+                            alert('Could not connect to server');
+                            removeBtn.disabled = false;
+                            removeBtn.innerHTML = '<i class="fa-solid fa-trash"></i> Remove Pet';
+                        }
+                    });
                     petsGrid.appendChild(petCard);
                 });
             } catch (error) {
