@@ -183,7 +183,7 @@ const loginAdmin = async (req, res) => {
 
 const getUsers = async (req, res) => {
   try {
-    const users = await User.find();
+    const users = await User.find().select("-password");
     res.json(users);
   } catch (error) {
     console.error("Error fetching users:", error);
@@ -193,7 +193,10 @@ const getUsers = async (req, res) => {
 
 const getAdminUser = async (req, res) => {
   try {
-    const admin = await Admin.findOne();
+    const admin = await Admin.findById(req.user.id).select("-password");
+    if (!admin) {
+      return res.status(404).json({ message: "Admin not found" });
+    }
     res.json(admin);
   } catch (error) {
     console.error("Error fetching admin user:", error);

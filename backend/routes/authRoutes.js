@@ -38,8 +38,8 @@ router.post("/admin/login", loginAdmin);
 // Get all users
 router.get("/users", auth, getUsers);
 
-// Get admin user
-router.get("/admin-user", getAdminUser);
+// Get admin user (currently logged-in admin)
+router.get("/admin-user", auth, getAdminUser);
 
 // Delete user
 router.delete("/users/:id", auth, deleteUser);

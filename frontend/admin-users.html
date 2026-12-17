@@ -38,7 +38,7 @@
                 <span class="fas fa-search"></span>
                 <input type="search" id="search-input" placeholder="Search">
             </div>
-            <div class="user-wrapper">
+            <div class="user-wrapper" onclick="window.location.href='admin-profile.html'" style="cursor: pointer;" title="View Admin Profile">
                 <div class="admin-avatar"><i class="fas fa-user-shield"></i></div>
                 <div>
                     <h4 id="admin-name">Admin</h4>
@@ -107,7 +107,10 @@
                 });
             });
 
-            // Fetch admin user info
+            // Pre-fill from sessionStorage and sync logged-in admin info
+            const storedAdminName = sessionStorage.getItem('adminName');
+            if (storedAdminName) document.getElementById('admin-name').innerText = storedAdminName;
+
             try {
                 const response = await fetch('/api/auth/admin-user', {
                     headers: {
@@ -117,6 +120,7 @@
                 const admin = await response.json();
                 if (admin && admin.name) {
                     document.getElementById('admin-name').innerText = admin.name;
+                    sessionStorage.setItem('adminName', admin.name);
                 }
             } catch (error) {
                 console.error('Error fetching admin user:', error);
